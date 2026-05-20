@@ -1,0 +1,93 @@
+/* HEAP inline iframe + banner styles */
+
+/* Inline preview iframe — replaces the mail service's source-view container.
+   Width/height are assigned via JS (explicit pixel values driven by the
+   `sizer` element passed by the adapter). The `width: 100%` here is just a
+   fallback before the JS measurement runs. */
+.heap-inline-frame {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: #fff;
+}
+
+/* Hide Gmail projector chrome that's irrelevant for HTML attachments —
+   the zoom +/- and reset buttons are designed for PDFs and images.
+   The class `.aLF-aPX-aMO-auF-bhP` is Gmail's wrapper around the three
+   zoom controls; targeting the wrapper is language-independent. The
+   aria-label selectors are belt-and-suspenders fallbacks if that class
+   ever changes. */
+body.heap-preview-detected .aLF-aPX-aMO-auF-bhP,
+body.heap-preview-detected [aria-label="축소"],
+body.heap-preview-detected [aria-label="확대"],
+body.heap-preview-detected [aria-label="확대/축소 재설정"],
+body.heap-preview-detected [aria-label="Zoom in"],
+body.heap-preview-detected [aria-label="Zoom out"],
+body.heap-preview-detected [aria-label="Reset zoom"] {
+  display: none !important;
+}
+
+/* In-page banner shown above the source view for non-whitelisted senders. */
+.heap-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  margin: 8px;
+  border-radius: 8px;
+  background: #e8f0fe;
+  border: 1px solid #c8d8f5;
+  color: #1a3470;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Apple SD Gothic Neo", "Noto Sans KR", Roboto, sans-serif;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+.heap-banner__icon { font-size: 18px; flex: none; }
+.heap-banner__text { flex: 1; min-width: 0; }
+.heap-banner__title { font-weight: 600; }
+.heap-banner__sub {
+  margin-top: 2px;
+  font-size: 12px;
+  color: #4a5d8f;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.heap-banner__actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+.heap-banner__btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: inherit;
+  border: 1px solid transparent;
+}
+.heap-banner__btn--secondary {
+  background: #fff;
+  border-color: #c8d8f5;
+  color: #1a3470;
+}
+.heap-banner__btn--secondary:hover { background: #f5f8ff; }
+.heap-banner__btn--primary {
+  background: #1a73e8;
+  border-color: #1a73e8;
+  color: #fff;
+  font-weight: 500;
+}
+.heap-banner__btn--primary:hover { background: #1561c2; }
+.heap-banner__btn--dismiss {
+  background: transparent;
+  color: #4a5d8f;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  font-size: 16px;
+  line-height: 1;
+}
+.heap-banner__btn--dismiss:hover { background: rgba(0, 0, 0, 0.06); }

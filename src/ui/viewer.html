@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>HEAP viewer</title>
+    <style>html,body{margin:0;padding:0;background:#fff;}</style>
+  </head>
+  <body>
+    <!--
+      SANDBOXED extension page (declared in manifest.sandbox.pages).
+      The permissive sandbox CSP allows the email HTML's inline scripts to run.
+
+      Flow:
+        1. Page loads; inline script below registers a postMessage listener
+           and notifies the parent that it's ready.
+        2. Content script postMessages { type:'heap:html', html }.
+        3. We write the email HTML via document.write (so its inline scripts
+           execute during parsing), then append a *patch script* via DOM —
+           NOT by surgery on the HTML string. The patch installs:
+             (a) an HTMLIFrameElement.prototype shim so any nested iframe
+                 the email creates (e.g. `<iframe id="cipher">` in XecureExpress,
+                 KB vestmail, hanacard UniSafeMail) transparently routes
+                 contentDocument/contentWindow access through a stub when
+                 the real one would throw cross-origin — our manifest sandbox
+                 cannot grant `allow-same-origin`, so nested-iframe writes
+                 would otherwise fail. Routing to the outer document means
+                 viewIframeContent / doAction / init / etc. all funnel here
+                 with no per-helper override needed;
+             (b) a document.write hook that re-fires lifecycle events and
+                 re-arms the print listener whenever the decrypted body
+                 rewrites the document (covers both the shim path and the
+                 direct-outer-write path like KB);
+             (c) a `heap:print` postMessage listener for the parent's
+                 print-button intercept.
+
+      Two failure modes we explicitly defend against:
+        - Email HTMLs that ship a `<meta http-equiv="Content-Security-Policy"
+          content="require-trusted-types-for 'script'">` would make follow-up
+          document.write throw. We create a permissive Trusted Types policy
+          up front and route writes through it.
+        - Doing string surgery on the email HTML (e.g. inserting our patch
+          right before `</body>`) broke for files whose own scripts contained
+          a `</body>` substring in a string literal — the insertion landed
+          inside the literal and corrupted the JS. Hence the DOM-API approach.
+    -->
+    <script>
+      (function () {
+        let ttPolicy = null;
+        try {
+          if (window.trustedTypes && window.trustedTypes.createPolicy) {
+            ttPolicy = window.trustedTypes.createPolicy('heap-viewer', {
+              createHTML: function (s) { return s; },
+              createScript: function (s) { return s; },
+            });
+          }
+        } catch (e) { /* policy already exists or disallowed */ }
+        function asHTML(s) { return ttPolicy ? ttPolicy.createHTML(s) : s; }
+        function asScript(s) { return ttPolicy ? ttPolicy.createScript(s) : s; }
+
+        // The patch body — plain JS that we inject as a real DOM `<script>`
+        // element AFTER document.write, so we never touch the email HTML
+        // string itself (string surgery would corrupt JS literals that
+        // happen to contain `</body>` etc.).
+        //
+        // Three pieces, all defined in PATCH_BODY below:
+        //   1) `patchIframePrototype()` — overrides HTMLIFrameElement's
+        //      contentDocument / contentWindow getters so every iframe
+        //      (existing and future) falls back to a stub when the real
+        //      access would throw cross-origin. The stub's write() routes
+        //      to the OUTER document; empty writes are ignored so callers
+        //      that "clear" the iframe via `_doc.write("")` don't wipe us.
+        //      This handles all Korean security-mail patterns (XecureExpress
+        //      `<iframe id="cipher">`, KB vestmail, hanacard UniSafeMail,
+        //      etc.) without per-helper overrides — viewIframeContent /
+        //      doAction / init / N() all funnel through this path.
+        //   2) `document.write` hook — re-fires lifecycle events
+        //      (DOMContentLoaded / load / resize) and re-arms the print
+        //      listener whenever the rendered content rewrites the document.
+        //      Covers both the shim path (stub → outer write) and the
+        //      direct-outer-write path (KB and similar that call
+        //      `document.write` straight on the outer document).
+        //   3) `installPrintListener()` — registers a `heap:print`
+        //      postMessage handler. The parent's content-script-level print
+        //      button intercept (gmail.js) postMessages this whenever the
+        //      Gmail print button is clicked. Listener is deduped (single
+        //      window.__heapPrintListener) so repeated document.writes
+        //      don't stack handlers that would open the print dialog N
+        //      times per click.
+        const PATCH_BODY = [
+          '(function(){',
+          '  try {',
+          '    function afterDecryptedRender() {',
+          '      // The just-written document replaced this script\'s host.',
+          '      // (a) re-install our heap:print listener (window listeners',
+          '      //     usually survive document.open but not always),',
+          '      // (b) fire lifecycle events so any body onload handlers',
+          '      //     in the decrypted content run, and',
+          '      // (c) tell the parent so it re-measures the iframe.',
+          '      setTimeout(function(){',
+          '        try { installPrintListener(); } catch (e) {}',
+          '        try { window.document.dispatchEvent(new Event("DOMContentLoaded", { bubbles: true })); } catch (e) {}',
+          '        try { window.dispatchEvent(new Event("load")); } catch (e) {}',
+          '        try { window.dispatchEvent(new Event("resize")); } catch (e) {}',
+          '        try {',
+          '          if (window.parent && window.parent !== window)',
+          '            window.parent.postMessage({ type: "heap:rendered" }, "*");',
+          '        } catch (e) {}',
+          '      }, 0);',
+          '    }',
+          '    function makeStubDoc() {',
+          '      return {',
+          '        open: function(){},',
+          '        close: function(){},',
+          '        write: function(html){',
+          '          var s = String(html == null ? "" : html);',
+          '          if (!s || !s.replace(/\\s/g, "")) return;',
+          '          try {',
+          '            window.document.open();',
+          '            window.document.write(s);',
+          '            window.document.close();',
+          '          } catch (e) {}',
+          '        },',
+          '        writeln: function(html){ this.write((html == null ? "" : html) + "\\n"); },',
+          '        get readyState(){ return "complete"; },',
+          '        get characterSet(){ return window.document.characterSet; },',
+          '      };',
+          '    }',
+          '    function makeStubWin(stubDoc) {',
+          '      return {',
+          '        document: stubDoc,',
+          '        focus: function(){},',
+          '        print: function(){ try { window.print(); } catch (e) {} },',
+          '        addEventListener: function(){},',
+          '        removeEventListener: function(){},',
+          '      };',
+          '    }',
+          '    function patchIframePrototype() {',
+          '      // Patch HTMLIFrameElement.prototype so EVERY iframe (current',
+          '      // and any added later) routes contentDocument/Window through',
+          '      // our stub when the real one would throw cross-origin. Trying',
+          '      // the original getter first means iframes that load real same-',
+          '      // origin content (with src=) still work as before — we only',
+          '      // fall back to the stub when access throws.',
+          '      var proto = HTMLIFrameElement.prototype;',
+          '      if (proto.__heapPatched__) return;',
+          '      var origDoc = Object.getOwnPropertyDescriptor(proto, "contentDocument");',
+          '      var origWin = Object.getOwnPropertyDescriptor(proto, "contentWindow");',
+          '      if (!origDoc || !origWin) return;',
+          '      var stubDoc = makeStubDoc();',
+          '      var stubWin = makeStubWin(stubDoc);',
+          '      try {',
+          '        Object.defineProperty(proto, "contentDocument", {',
+          '          configurable: true,',
+          '          get: function() {',
+          '            try { var d = origDoc.get.call(this); if (d) return d; }',
+          '            catch (e) {}',
+          '            return stubDoc;',
+          '          },',
+          '        });',
+          '        Object.defineProperty(proto, "contentWindow", {',
+          '          configurable: true,',
+          '          get: function() {',
+          '            try {',
+          '              var w = origWin.get.call(this);',
+          '              if (w) { try { void w.document; return w; } catch (e) {} }',
+          '            } catch (e) {}',
+          '            return stubWin;',
+          '          },',
+          '        });',
+          '        proto.__heapPatched__ = true;',
+          '      } catch (e) {}',
+          '    }',
+          '    function installPrintListener() {',
+          '      // Re-register removes the previous listener first so a series',
+          '      // of document.writes (each fires afterDecryptedRender) does',
+          '      // not stack duplicate handlers — otherwise one print click',
+          '      // opens the dialog N times.',
+          '      if (window.__heapPrintListener) {',
+          '        try { window.removeEventListener("message", window.__heapPrintListener); }',
+          '        catch (e) {}',
+          '      }',
+          '      window.__heapPrintListener = function (e) {',
+          '        var m = e && e.data;',
+          '        if (!m || m.type !== "heap:print") return;',
+          '        try { window.print(); } catch (err) {}',
+          '      };',
+          '      window.addEventListener("message", window.__heapPrintListener);',
+          '    }',
+          '    // Hook document.write so we re-install our print listener +',
+          '    // fire lifecycle events whenever the rendered content rewrites',
+          '    // the document — covers both our cipher-iframe shim (which',
+          '    // calls window.document.write) and the KB-style path where',
+          '    // the email itself does document.write() straight on the',
+          '    // outer document. We hook .write not .open because Chrome\'s',
+          '    // implicit open triggered by .write on a closed document',
+          '    // bypasses the open() method.',
+          '    try {',
+          '      var origDocWrite = document.write.bind(document);',
+          '      document.write = function(){',
+          '        var r = origDocWrite.apply(document, arguments);',
+          '        var hasContent = false;',
+          '        for (var i = 0; i < arguments.length; i++) {',
+          '          if (arguments[i] && String(arguments[i]).replace(/\\s/g, "")) { hasContent = true; break; }',
+          '        }',
+          '        if (hasContent) afterDecryptedRender();',
+          '        return r;',
+          '      };',
+          '    } catch (e) {}',
+          '    patchIframePrototype();',
+          '    installPrintListener();',
+          '  } catch (e) { console.error("[HEAP patch] failed:", e); }',
+          '})();',
+        ].join('\n');
+
+        function render(html) {
+          try {
+            document.open();
+            document.write(asHTML(html));
+            document.close();
+          } catch (err) {
+            console.error('[HEAP viewer] document.write failed:', err);
+            try { document.documentElement.innerHTML = asHTML(String(html)); }
+            catch (e) { console.error('[HEAP viewer] innerHTML fallback also failed:', e); }
+          }
+          // Inject the patch via DOM — never inside the email HTML string,
+          // so we can't accidentally break the email's own scripts.
+          try {
+            const s = document.createElement('script');
+            try { s.textContent = asScript(PATCH_BODY); }
+            catch (e) { s.text = PATCH_BODY; }
+            (document.documentElement || document.body || document).appendChild(s);
+          } catch (e) {
+            console.error('[HEAP viewer] patch injection failed:', e);
+          }
+          // Fire the lifecycle events document.open/write skips. Many email
+          // HTMLs only populate themselves from a `<body onload="...">`
+          // attribute (ContentsLoad, init, etc.) and would otherwise leave
+          // a blank page. Also nudge the parent so it re-measures the iframe.
+          setTimeout(function () {
+            try {
+              document.dispatchEvent(new Event('DOMContentLoaded', { bubbles: true }));
+              window.dispatchEvent(new Event('load'));
+              window.dispatchEvent(new Event('resize'));
+              if (window.parent && window.parent !== window) {
+                window.parent.postMessage({ type: 'heap:rendered' }, '*');
+              }
+            } catch (e) {}
+          }, 0);
+        }
+
+        window.addEventListener('message', function (e) {
+          var msg = e && e.data;
+          if (!msg) return;
+          if (msg.type === 'heap:html') {
+            render(String(msg.html || ''));
+          } else if (msg.type === 'heap:print') {
+            try { window.print(); } catch (err) {}
+          }
+        });
+
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage({ type: 'heap:ready' }, '*');
+        }
+      })();
+    </script>
+  </body>
+</html>

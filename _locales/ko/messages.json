@@ -1,0 +1,38 @@
+{
+  "extensionName": {
+    "message": "HTML 이메일 첨부 미리보기 HTML Email Attachment Preview"
+  },
+  "extensionDescription": {
+    "message": "HTML 이메일 첨부파일을 다운로드 없이 바로 미리보기. 발신자별 화이트리스트로 안전하게."
+  },
+  "actionTitle": {
+    "message": "HTML 이메일 첨부 미리보기"
+  },
+  "bannerTitle": {
+    "message": "이 HTML 첨부를 렌더링해서 보시겠어요?"
+  },
+  "bannerSender": {
+    "message": "발신자: $EMAIL$",
+    "placeholders": {
+      "email": { "content": "$1" }
+    }
+  },
+  "bannerOnce": {
+    "message": "한 번만 렌더"
+  },
+  "bannerAlways": {
+    "message": "이 발신자 항상 허용"
+  },
+  "bannerDismiss": {
+    "message": "닫기"
+  },
+  "popupTitle": {
+    "message": "신뢰하는 발신자"
+  },
+  "popupEmpty": {
+    "message": "등록된 발신자가 없습니다. 배너의 \"이 발신자 항상 허용\"을 누르면 자동으로 추가됩니다."
+  },
+  "popupRemove": {
+    "message": "제거"
+  }
+}

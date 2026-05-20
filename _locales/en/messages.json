@@ -1,0 +1,38 @@
+{
+  "extensionName": {
+    "message": "HTML Email Attachment Preview"
+  },
+  "extensionDescription": {
+    "message": "Preview HTML email attachments inline — no download required. With a per-sender whitelist."
+  },
+  "actionTitle": {
+    "message": "HTML Email Attachment Preview"
+  },
+  "bannerTitle": {
+    "message": "Render this HTML attachment?"
+  },
+  "bannerSender": {
+    "message": "Sender: $EMAIL$",
+    "placeholders": {
+      "email": { "content": "$1" }
+    }
+  },
+  "bannerOnce": {
+    "message": "Render once"
+  },
+  "bannerAlways": {
+    "message": "Always trust this sender"
+  },
+  "bannerDismiss": {
+    "message": "Dismiss"
+  },
+  "popupTitle": {
+    "message": "Trusted senders"
+  },
+  "popupEmpty": {
+    "message": "No trusted senders yet. They will be added when you choose \"Always trust this sender\" on the banner."
+  },
+  "popupRemove": {
+    "message": "Remove"
+  }
+}

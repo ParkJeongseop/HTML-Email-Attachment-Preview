@@ -1,0 +1,4 @@
+.tmp/
+node_modules/
+html-email-attachment-preview-*.zip
+publish/
