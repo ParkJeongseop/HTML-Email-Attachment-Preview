@@ -18,6 +18,7 @@
 
 (function () {
   const PRE_SELECTOR    = 'pre.aLF-aPX-K0-aPE';
+  const ATTACH_WRAPPER  = '.aLF-aPX-K0';          // one per attachment in popout
   const BANNER_TARGET   = '.aLF-aPX-K0-aOg';     // ancestor of <pre>, full width
   const SENDER_SELECTOR = '.gD';                  // span carrying email="" attr
 
@@ -28,38 +29,53 @@
   // pres appear after scrolling. Concatenating the textContent of all pres
   // gives the full HTML — no need for the fetch endpoint Gmail uses
   // internally.
-  function collectPresText() {
-    return Array.from(document.querySelectorAll(PRE_SELECTOR))
+  //
+  // Scoped to one attachment's wrapper — in popout view with multiple
+  // attachments, each attachment has its own `.aLF-aPX-K0` containing its
+  // own pre(s); scanning document-wide would splice their HTML together
+  // and leave the other attachments blank when we later remove the pres.
+  function collectPresText(scope) {
+    return Array.from((scope || document).querySelectorAll(PRE_SELECTOR))
       .map((p) => p.textContent || '')
       .join('');
   }
 
+  // In-flight de-duplication. With multi-attachment popout, `scan()` kicks
+  // off one `handle()` per attachment back-to-back, and they all hit
+  // `loadAllPages()` concurrently. Without dedup, each handle would capture
+  // its own `origScrollTop` snapshot — the later ones snapshot AFTER the
+  // first has already scrolled to the bottom, so the "restore" leaves the
+  // page stuck at the bottom. Sharing one in-flight promise means we capture
+  // and restore exactly once per scan burst.
+  let loadAllPagesPromise = null;
   async function loadAllPages() {
-    // Drive Gmail's lazy-load: scroll the preview pane until no new pres
-    // get appended.
-    const scrollable = document.querySelector('.aLF-aPX-K0-aPH');
-    if (!scrollable) return;
-    const origScrollTop = scrollable.scrollTop;
-    let lastCount = -1;
-    for (let i = 0; i < 20; i++) {
-      scrollable.scrollTop = scrollable.scrollHeight;
-      await new Promise((r) => setTimeout(r, 400));
-      const count = document.querySelectorAll(PRE_SELECTOR).length;
-      if (count === lastCount) break;
-      lastCount = count;
-    }
-    // Restore scroll position so the user doesn't see us scrolling.
-    scrollable.scrollTop = origScrollTop;
+    if (loadAllPagesPromise) return loadAllPagesPromise;
+    loadAllPagesPromise = (async () => {
+      const scrollable = document.querySelector('.aLF-aPX-K0-aPH');
+      if (!scrollable) return;
+      const origScrollTop = scrollable.scrollTop;
+      let lastCount = -1;
+      for (let i = 0; i < 20; i++) {
+        scrollable.scrollTop = scrollable.scrollHeight;
+        await new Promise((r) => setTimeout(r, 400));
+        const count = document.querySelectorAll(PRE_SELECTOR).length;
+        if (count === lastCount) break;
+        lastCount = count;
+      }
+      // Restore scroll position so the user doesn't see us scrolling.
+      scrollable.scrollTop = origScrollTop;
+    })().finally(() => { loadAllPagesPromise = null; });
+    return loadAllPagesPromise;
   }
 
-  async function getFullHtml() {
+  async function getFullHtml(scope) {
     // Always scroll-then-collect. Skipping the scroll when the initial text
     // already contains `</body>`/`</html>` was unreliable — many email
     // HTMLs have closing tags mid-content followed by more scripts, which
     // tripped the shortcut and produced truncated renders. The scroll loop
     // is a no-op when there's only one page anyway.
     await loadAllPages();
-    return collectPresText();
+    return collectPresText(scope);
   }
 
   function isPreviewPage() {
@@ -96,7 +112,12 @@
     if (pre.dataset.heapHandled === '1') return;
     pre.dataset.heapHandled = '1';
 
-    const html = await getFullHtml();
+    // Scope all DOM lookups to this attachment's wrapper — popout view can
+    // hold multiple attachments side by side, and bleeding across them
+    // (concatenating their HTML, or removing siblings' pres) leaves the
+    // others blank.
+    const wrapper = pre.closest(ATTACH_WRAPPER) || document;
+    const html = await getFullHtml(wrapper);
     if (!html || html.length < 50) return;        // not loaded yet
     const senderEmail = getSenderEmail();
     const filename = getFilename();
@@ -104,13 +125,14 @@
     // Replace just the <pre> — iframe takes its exact slot inside Gmail's
     // existing preview chrome.
     const anchor = pre;
-    const sizer  = pre.closest('.aLF-aPX-K0');
+    const sizer  = wrapper === document ? null : wrapper;
     const render = () => {
       // The scroll-to-load step appended extra <pre> elements for multi-
       // page attachments. Remove them now — only `pre` will be replaced by
       // the iframe, and leaving siblings around shows their raw code below
-      // the rendered preview.
-      document.querySelectorAll(PRE_SELECTOR).forEach((p) => {
+      // the rendered preview. Scoped to this attachment's wrapper so we
+      // don't wipe pres belonging to other attachments in popout view.
+      wrapper.querySelectorAll(PRE_SELECTOR).forEach((p) => {
         if (p !== pre) p.remove();
       });
       // Capture references BEFORE replaceWith (pre will be detached after).
@@ -262,10 +284,20 @@
     // work both in the in-page projector and in the popout new window,
     // regardless of whether the user has clicked render yet.
     document.body.classList.add('heap-preview-detected');
-    const pre = document.querySelector(PRE_SELECTOR);
-    if (pre && pre.textContent && pre.textContent.length > 50) {
+    // Popout view can contain multiple attachments side by side — process
+    // each attachment independently. Iterate pres directly (rather than
+    // wrappers) so that even if `ATTACH_WRAPPER` ever stops matching
+    // — e.g. Gmail tweaks the wrapper class — we still pick up pres and
+    // degrade gracefully to single-attachment behavior. Within a wrapper,
+    // only the first pre triggers handle(); the rest are multi-page
+    // continuations folded in by collectPresText() during handle().
+    document.querySelectorAll(PRE_SELECTOR).forEach((pre) => {
+      if (pre.dataset.heapHandled === '1') return;
+      if (!pre.textContent || pre.textContent.length < 50) return;
+      const wrapper = pre.closest(ATTACH_WRAPPER);
+      if (wrapper && wrapper.querySelector(PRE_SELECTOR) !== pre) return;
       handle(pre);
-    }
+    });
   }
 
   // Initial check + ongoing observation. Gmail loads the <pre> asynchronously
