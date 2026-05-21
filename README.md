@@ -13,6 +13,8 @@ HTML attachments can execute scripts, so this extension uses two layers:
 
 The sandboxed extension page is the actual security boundary. The whitelist exists for user comfort.
 
+The extension popup also offers an explicit opt-in **auto-allow** toggle: when on, every detected HTML attachment renders directly, skipping the per-sender banner. The sandbox boundary still applies, but the per-sender confirmation step is removed.
+
 ## Supported mail services
 
 - Gmail ✅

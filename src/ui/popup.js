@@ -1,13 +1,41 @@
-// Popup: list and remove trusted senders.
+// Popup: auto-allow toggle + trusted sender management.
 
 const i18n = (k) => chrome.i18n.getMessage(k) || k;
-const KEY = 'senderWhitelist';
+const WHITELIST_KEY = 'senderWhitelist';
+const AUTO_ALLOW_KEY = 'autoAllowAll';
 
-async function render() {
+async function readState() {
+  const { [WHITELIST_KEY]: list = [], [AUTO_ALLOW_KEY]: autoAllow = false } =
+    await chrome.storage.sync.get([WHITELIST_KEY, AUTO_ALLOW_KEY]);
+  return { list, autoAllow: !!autoAllow };
+}
+
+function applyAutoAllowUI(autoAllow) {
+  const section = document.getElementById('sendersSection');
+  const inactiveNote = document.getElementById('sendersInactive');
+  if (autoAllow) {
+    section.classList.add('inactive');
+    inactiveNote.classList.remove('hidden');
+  } else {
+    section.classList.remove('inactive');
+    inactiveNote.classList.add('hidden');
+  }
+}
+
+function renderStatic() {
   document.getElementById('title').textContent = i18n('popupTitle');
+  document.getElementById('autoAllowLabel').textContent =
+    i18n('settingsAutoAllowLabel');
+  document.getElementById('autoAllowWarning').textContent =
+    i18n('settingsAutoAllowWarning');
+  document.getElementById('sendersTitle').textContent =
+    i18n('popupSendersHeading');
+  document.getElementById('sendersInactive').textContent =
+    i18n('popupSendersInactive');
   document.getElementById('empty').textContent = i18n('popupEmpty');
+}
 
-  const { [KEY]: list = [] } = await chrome.storage.sync.get(KEY);
+function renderSenderList(list) {
   const ul = document.getElementById('list');
   const empty = document.getElementById('empty');
   ul.innerHTML = '';
@@ -31,11 +59,13 @@ async function render() {
     btn.textContent = i18n('popupRemove');
     btn.addEventListener('click', async () => {
       const target = email.toLowerCase();
-      const { [KEY]: cur = [] } = await chrome.storage.sync.get(KEY);
+      const { [WHITELIST_KEY]: cur = [] } =
+        await chrome.storage.sync.get(WHITELIST_KEY);
       await chrome.storage.sync.set({
-        [KEY]: cur.filter((e) => e.toLowerCase() !== target),
+        [WHITELIST_KEY]: cur.filter((e) => e.toLowerCase() !== target),
       });
-      render();
+      const { list } = await readState();
+      renderSenderList(list);
     });
 
     li.appendChild(span);
@@ -44,4 +74,19 @@ async function render() {
   }
 }
 
-render();
+async function init() {
+  renderStatic();
+
+  const { list, autoAllow } = await readState();
+  const toggle = document.getElementById('autoAllow');
+  toggle.checked = autoAllow;
+  applyAutoAllowUI(autoAllow);
+  renderSenderList(list);
+
+  toggle.addEventListener('change', async () => {
+    await chrome.storage.sync.set({ [AUTO_ALLOW_KEY]: toggle.checked });
+    applyAutoAllowUI(toggle.checked);
+  });
+}
+
+init();

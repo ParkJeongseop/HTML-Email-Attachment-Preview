@@ -27,12 +27,24 @@
     "message": "Dismiss"
   },
   "popupTitle": {
+    "message": "HTML Email Attachment Preview"
+  },
+  "popupSendersHeading": {
     "message": "Trusted senders"
+  },
+  "popupSendersInactive": {
+    "message": "Auto-allow is on, so the sender list isn't used. Turn it off to manage trusted senders."
   },
   "popupEmpty": {
     "message": "No trusted senders yet. They will be added when you choose \"Always trust this sender\" on the banner."
   },
   "popupRemove": {
     "message": "Remove"
+  },
+  "settingsAutoAllowLabel": {
+    "message": "Auto-render all HTML attachments"
+  },
+  "settingsAutoAllowWarning": {
+    "message": "Every HTML attachment will render without asking. They still run inside a sandboxed extension page with an opaque origin, but make sure that matches your risk tolerance."
   }
 }

@@ -8,6 +8,45 @@ body {
   color: #222;
 }
 h1 { margin: 0 0 10px; font-size: 14px; }
+h2 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.settings {
+  padding: 8px 0 12px;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 12px;
+}
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+.toggle input { margin: 0; }
+.toggle-label { flex: 1; }
+.settings-warning {
+  margin: 6px 0 0;
+  color: #a37200;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.senders { transition: opacity 0.15s; }
+.senders.inactive { opacity: 0.5; pointer-events: none; }
+.inactive-note {
+  margin: 0 0 8px;
+  color: #888;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
 ul { list-style: none; margin: 0; padding: 0; }
 li {
   display: flex;

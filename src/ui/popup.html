@@ -6,8 +6,22 @@
   </head>
   <body>
     <h1 id="title"></h1>
-    <ul id="list"></ul>
-    <p id="empty" class="hidden"></p>
+
+    <section class="settings">
+      <label class="toggle">
+        <input type="checkbox" id="autoAllow" />
+        <span class="toggle-label" id="autoAllowLabel"></span>
+      </label>
+      <p class="settings-warning" id="autoAllowWarning"></p>
+    </section>
+
+    <section class="senders" id="sendersSection">
+      <h2 id="sendersTitle"></h2>
+      <p id="sendersInactive" class="inactive-note hidden"></p>
+      <ul id="list"></ul>
+      <p id="empty" class="hidden"></p>
+    </section>
+
     <script src="popup.js"></script>
   </body>
 </html>

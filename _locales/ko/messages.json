@@ -27,12 +27,24 @@
     "message": "닫기"
   },
   "popupTitle": {
+    "message": "HTML 이메일 첨부 미리보기"
+  },
+  "popupSendersHeading": {
     "message": "신뢰하는 발신자"
+  },
+  "popupSendersInactive": {
+    "message": "자동 허용이 켜져 있어 발신자 목록은 사용되지 않습니다. 끄면 다시 관리할 수 있습니다."
   },
   "popupEmpty": {
     "message": "등록된 발신자가 없습니다. 배너의 \"이 발신자 항상 허용\"을 누르면 자동으로 추가됩니다."
   },
   "popupRemove": {
     "message": "제거"
+  },
+  "settingsAutoAllowLabel": {
+    "message": "모든 HTML 첨부 자동 허용"
+  },
+  "settingsAutoAllowWarning": {
+    "message": "모든 HTML 첨부가 확인 없이 바로 렌더링됩니다. 샌드박스 확장 페이지(opaque origin)에서 격리되어 실행되지만, 위험 감수 범위에 맞는지 확인하세요."
   }
 }

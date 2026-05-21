@@ -165,7 +165,10 @@
     // on a non-click event.
     installPrintIntercept();
 
-    if (senderEmail && await window.HEAP.whitelist.has(senderEmail)) {
+    // Auto-allow mode (opt-in from popup) bypasses the per-sender banner
+    // entirely — every detected HTML attachment renders directly.
+    const autoAllow = await window.HEAP.settings.get();
+    if (autoAllow || (senderEmail && await window.HEAP.whitelist.has(senderEmail))) {
       render();
       return;
     }

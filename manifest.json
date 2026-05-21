@@ -22,6 +22,7 @@
       "matches": ["https://mail.google.com/*"],
       "js": [
         "src/lib/sender-extract.js",
+        "src/lib/settings.js",
         "src/lib/whitelist.js",
         "src/lib/banner.js",
         "src/lib/viewer.js",
