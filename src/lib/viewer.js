@@ -20,6 +20,7 @@
 
 (function () {
   const VIEWER_URL = chrome.runtime.getURL('src/ui/viewer.html');
+  const VIEWER_WINDOW_URL = chrome.runtime.getURL('src/ui/viewer-window.html');
 
   function forceReflow(iframe) {
     const orig = iframe.style.minHeight;
@@ -106,6 +107,33 @@
     };
   }
 
+  /**
+   * openInNewWindow({ url, filename })
+   *   Opens the viewer wrapper page (a non-sandbox extension page) in
+   *   a new browser window. The wrapper page then fetches the download
+   *   URL through background, embeds the sandbox viewer.html as an
+   *   iframe, and posts the HTML once both sides are ready.
+   *
+   *   The sandbox page itself CANNOT be opened as a top-level window —
+   *   Chrome rejects it with "Unsafe attempt to load URL ... Domains,
+   *   protocols and ports must match." The wrapper page exists purely
+   *   to give the sandbox iframe a home that's allowed at top-level.
+   *
+   *   The window MUST be opened synchronously inside the click handler
+   *   or the popup blocker will reject it.
+   */
+  function openInNewWindow({ url, filename }) {
+    const features = [
+      'width=900', 'height=650', 'top=50', 'left=50',
+      'resizable=yes', 'scrollbars=yes',
+    ].join(',');
+    const params = new URLSearchParams();
+    if (url) params.set('url', url);
+    if (filename) params.set('name', filename);
+    const target = VIEWER_WINDOW_URL + '?' + params.toString();
+    return window.open(target, '_blank', features);
+  }
+
   window.HEAP = window.HEAP || {};
-  window.HEAP.viewer = { openPreview };
+  window.HEAP.viewer = { openPreview, openInNewWindow };
 })();

@@ -46,5 +46,17 @@
   },
   "settingsAutoAllowWarning": {
     "message": "Every HTML attachment will render without asking. They still run inside a sandboxed extension page with an opaque origin, but make sure that matches your risk tolerance."
+  },
+  "naverPreviewBtn": {
+    "message": "Preview attachment"
+  },
+  "viewerWindowLoading": {
+    "message": "Loading attachment…"
+  },
+  "viewerWindowErrorTitle": {
+    "message": "Cannot preview"
+  },
+  "viewerWindowMissingUrl": {
+    "message": "No attachment URL was provided."
   }
 }

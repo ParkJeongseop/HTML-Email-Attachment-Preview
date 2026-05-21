@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>HTML Email Attachment Preview</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --text: #1f2024;
+        --muted: #6b7079;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg: #1e1f23; --text: #e8eaed; --muted: #a0a4ad; }
+      }
+      html, body { margin: 0; padding: 0; height: 100%; background: var(--bg); }
+      #viewer { width: 100%; height: 100%; border: 0; display: block; }
+      .loading, .error {
+        position: absolute; inset: 0;
+        display: flex; align-items: center; justify-content: center;
+        flex-direction: column; gap: 12px;
+        color: var(--muted);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+          "Apple SD Gothic Neo", "Noto Sans KR", Roboto, sans-serif;
+        font-size: 13px;
+      }
+      .spinner {
+        width: 28px; height: 28px;
+        border: 2.5px solid rgba(127,127,127,0.25);
+        border-top-color: var(--muted);
+        border-radius: 50%;
+        animation: spin 0.8s linear infinite;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .error h1 { margin: 0; font-size: 15px; color: var(--text); font-weight: 600; }
+      .error p { margin: 0; max-width: 360px; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <div id="loadingLabel"></div>
+    </div>
+    <div class="error" id="errorView" style="display:none">
+      <h1 id="errorTitle"></h1>
+      <p id="errorBody"></p>
+    </div>
+    <iframe id="viewer" src="viewer.html" style="display:none"></iframe>
+
+    <!--
+      Wrapper page for the sandboxed viewer.
+
+      Why a wrapper exists:
+        sandbox.pages can't be opened as a top-level window — they're
+        designed to live inside an iframe (opaque origin, no top-level
+        navigation). Chrome will refuse the load with "Unsafe attempt
+        to load URL ... Domains, protocols and ports must match." So
+        this non-sandbox extension page is what we put in the new
+        window, and we embed viewer.html as an iframe inside it.
+
+      Inline scripts are forbidden on regular extension pages by MV3
+      CSP — viewer-window.js lives in its own file for that reason.
+    -->
+    <script src="viewer-window.js"></script>
+  </body>
+</html>

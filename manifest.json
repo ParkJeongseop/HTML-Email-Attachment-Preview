@@ -15,7 +15,9 @@
     "storage"
   ],
   "host_permissions": [
-    "https://mail.google.com/*"
+    "https://mail.google.com/*",
+    "https://mail.naver.com/*",
+    "https://download.mail.naver.com/*"
   ],
   "content_scripts": [
     {
@@ -30,6 +32,19 @@
       ],
       "css": ["src/styles/common.css"],
       "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://mail.naver.com/*"],
+      "js": [
+        "src/lib/sender-extract.js",
+        "src/lib/settings.js",
+        "src/lib/whitelist.js",
+        "src/lib/banner.js",
+        "src/lib/viewer.js",
+        "src/adapters/naver.js"
+      ],
+      "css": ["src/styles/common.css"],
+      "run_at": "document_idle"
     }
   ],
   "sandbox": {
@@ -40,9 +55,13 @@
   },
   "web_accessible_resources": [
     {
-      "resources": ["src/ui/viewer.html"],
+      "resources": [
+        "src/ui/viewer.html",
+        "src/ui/viewer-window.html"
+      ],
       "matches": [
-        "https://mail.google.com/*"
+        "https://mail.google.com/*",
+        "https://mail.naver.com/*"
       ]
     }
   ],
