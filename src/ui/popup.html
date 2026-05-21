@@ -5,14 +5,33 @@
     <link rel="stylesheet" href="popup.css" />
   </head>
   <body>
-    <h1 id="title"></h1>
+    <header class="header">
+      <svg class="shield" viewBox="0 0 24 24" width="20" height="20"
+           fill="none" stroke="currentColor" stroke-width="2"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 2 L4 6 v6 c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10 V6 z"/>
+      </svg>
+      <h1 id="title"></h1>
+    </header>
 
     <section class="settings">
-      <label class="toggle">
-        <input type="checkbox" id="autoAllow" />
+      <label class="toggle-row" for="autoAllow">
         <span class="toggle-label" id="autoAllowLabel"></span>
+        <span class="switch">
+          <input type="checkbox" id="autoAllow" />
+          <span class="switch-track" aria-hidden="true"></span>
+        </span>
       </label>
-      <p class="settings-warning" id="autoAllowWarning"></p>
+      <div class="warning">
+        <svg class="warning-icon" viewBox="0 0 24 24" width="14" height="14"
+             fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10.3 3.86 L1.82 18 a2 2 0 0 0 1.71 3 h16.94 a2 2 0 0 0 1.71-3 L13.71 3.86 a2 2 0 0 0-3.42 0 z"/>
+          <line x1="12" y1="9" x2="12" y2="13"/>
+          <line x1="12" y1="17" x2="12.01" y2="17"/>
+        </svg>
+        <p class="warning-text" id="autoAllowWarning"></p>
+      </div>
     </section>
 
     <section class="senders" id="sendersSection">

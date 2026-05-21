@@ -1,84 +1,224 @@
+/* Design tokens. Light by default; dark mode swaps the same variables so
+   every component picks the right palette automatically. */
+:root {
+  --bg:              #ffffff;
+  --surface:         #f5f6f8;
+  --border:          #e4e6ea;
+  --border-strong:   #cdd1d6;
+  --text:            #1f2024;
+  --text-muted:      #5c6168;
+  --text-faint:      #8a8f97;
+  --accent:          #1a73e8;
+  --accent-hover:    #1764cf;
+  --accent-faint:    rgba(26, 115, 232, 0.18);
+  --danger:          #c0392b;
+  --danger-bg:       #fdecec;
+  --warning-text:    #8a5500;
+  --warning-bg:      #fff7e0;
+  --warning-border:  #f0d896;
+  --shadow-sm:       0 1px 2px rgba(0, 0, 0, 0.10);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:             #1e1f23;
+    --surface:        #292a2f;
+    --border:         #383a40;
+    --border-strong:  #4a4d54;
+    --text:           #e8eaed;
+    --text-muted:     #a4a8b0;
+    --text-faint:     #6e7079;
+    --accent:         #5b9bf7;
+    --accent-hover:   #7eb1f9;
+    --accent-faint:   rgba(91, 155, 247, 0.22);
+    --danger:         #f08075;
+    --danger-bg:      rgba(240, 128, 117, 0.14);
+    --warning-text:   #f0c674;
+    --warning-bg:     rgba(240, 198, 116, 0.08);
+    --warning-border: rgba(240, 198, 116, 0.30);
+    --shadow-sm:      0 1px 2px rgba(0, 0, 0, 0.35);
+  }
+}
+
+* { box-sizing: border-box; }
+
 body {
   margin: 0;
-  padding: 14px 16px;
-  width: 280px;
+  padding: 16px 18px 18px;
+  width: 300px;
+  background: var(--bg);
+  color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
     "Apple SD Gothic Neo", "Noto Sans KR", Roboto, sans-serif;
   font-size: 13px;
-  color: #222;
-}
-h1 { margin: 0 0 10px; font-size: 14px; }
-h2 {
-  margin: 0 0 6px;
-  font-size: 12px;
-  font-weight: 600;
-  color: #555;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
-.settings {
-  padding: 8px 0 12px;
-  border-bottom: 1px solid #eee;
-  margin-bottom: 12px;
-}
-.toggle {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  cursor: pointer;
-  user-select: none;
-}
-.toggle input { margin: 0; }
-.toggle-label { flex: 1; }
-.settings-warning {
-  margin: 6px 0 0;
-  color: #a37200;
-  font-size: 11px;
   line-height: 1.45;
 }
 
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 14px;
+}
+.header h1 {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  color: var(--text);
+}
+.shield { color: var(--accent); flex: none; }
+
+/* Settings — auto-allow row + warning */
+.settings { margin-bottom: 18px; }
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 0 10px;
+  cursor: pointer;
+  user-select: none;
+}
+.toggle-label {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* iOS-style toggle switch (checkbox + track + thumb) */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 36px;
+  height: 20px;
+  flex: none;
+}
+.switch input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.switch-track {
+  position: absolute;
+  inset: 0;
+  background: var(--border-strong);
+  border-radius: 999px;
+  transition: background 0.18s ease;
+}
+.switch-track::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease;
+}
+.switch input:checked + .switch-track { background: var(--accent); }
+.switch input:checked + .switch-track::before { transform: translateX(16px); }
+.switch input:focus-visible + .switch-track {
+  box-shadow: 0 0 0 3px var(--accent-faint);
+}
+
+/* Warning box */
+.warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 9px 11px;
+  background: var(--warning-bg);
+  border: 1px solid var(--warning-border);
+  border-radius: 6px;
+  color: var(--warning-text);
+}
+.warning-icon { color: var(--warning-text); flex: none; margin-top: 2px; }
+.warning-text {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+/* Senders section */
 .senders { transition: opacity 0.15s; }
-.senders.inactive { opacity: 0.5; pointer-events: none; }
+.senders.inactive { opacity: 0.5; }
+.senders.inactive ul,
+.senders.inactive .remove { pointer-events: none; }
+
+.senders h2 {
+  margin: 0 0 10px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
 .inactive-note {
   margin: 0 0 8px;
-  color: #888;
+  color: var(--text-muted);
   font-size: 12px;
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
 ul { list-style: none; margin: 0; padding: 0; }
 li {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: 8px;
-  padding: 6px 0;
-  border-bottom: 1px solid #eee;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
 }
 li:last-child { border-bottom: none; }
 .email {
-  font-size: 12px;
-  color: #333;
+  flex: 1;
+  font-size: 12.5px;
+  color: var(--text);
   word-break: break-all;
   min-width: 0;
 }
+
+/* Remove button: subtle by default, danger on hover */
 .remove {
   flex: none;
-  font-size: 11px;
-  padding: 3px 8px;
-  border: 1px solid #ddd;
-  background: #fff;
-  border-radius: 4px;
-  cursor: pointer;
-  color: #b00;
+  padding: 4px 10px;
+  font-size: 11.5px;
   font-family: inherit;
+  font-weight: 500;
+  border: 1px solid var(--border);
+  background: transparent;
+  border-radius: 5px;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background 0.1s ease, border-color 0.1s ease, color 0.1s ease;
 }
-.remove:hover { background: #fdecec; }
+.remove:hover {
+  background: var(--danger-bg);
+  border-color: var(--danger);
+  color: var(--danger);
+}
+.remove:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--accent-faint);
+}
+
 #empty {
-  margin: 8px 0 0;
-  color: #888;
+  margin: 4px 0 0;
+  color: var(--text-muted);
   font-size: 12px;
   line-height: 1.5;
 }
+
 .hidden { display: none; }
