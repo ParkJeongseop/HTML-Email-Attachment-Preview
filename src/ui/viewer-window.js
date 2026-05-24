@@ -20,9 +20,22 @@
   const iframe = document.getElementById('viewer');
   const loadingEl = document.getElementById('loading');
   const errorView = document.getElementById('errorView');
+  const printBtn = document.getElementById('printBtn');
 
   document.getElementById('loadingLabel').textContent =
     chrome.i18n.getMessage('viewerWindowLoading') || 'Loading…';
+  printBtn.setAttribute('aria-label',
+    chrome.i18n.getMessage('viewerWindowPrint') || 'Print');
+
+  // Print routes through the sandbox viewer's existing heap:print
+  // handler — both viewer.html's own message listener and the patched
+  // listener inside the email's document context respond to it, so
+  // window.print() fires from whichever scope owns the current rendered
+  // body.
+  printBtn.addEventListener('click', () => {
+    try { iframe.contentWindow.postMessage({ type: 'heap:print' }, '*'); }
+    catch (e) { /* iframe may have been navigated away */ }
+  });
 
   let viewerReady = false;
   let html = null;
@@ -33,6 +46,7 @@
     iframe.contentWindow.postMessage({ type: 'heap:html', html }, '*');
     loadingEl.style.display = 'none';
     iframe.style.display = 'block';
+    printBtn.classList.add('visible');
   }
 
   function showError(title, body) {

@@ -58,5 +58,8 @@
   },
   "viewerWindowMissingUrl": {
     "message": "No attachment URL was provided."
+  },
+  "viewerWindowPrint": {
+    "message": "Print"
   }
 }

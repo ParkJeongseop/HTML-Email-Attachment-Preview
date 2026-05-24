@@ -58,5 +58,8 @@
   },
   "viewerWindowMissingUrl": {
     "message": "첨부파일 URL이 전달되지 않았습니다."
+  },
+  "viewerWindowPrint": {
+    "message": "인쇄"
   }
 }
