@@ -47,8 +47,11 @@
   "settingsAutoAllowWarning": {
     "message": "모든 HTML 첨부가 확인 없이 바로 렌더링됩니다. 샌드박스 확장 페이지(opaque origin)에서 격리되어 실행되지만, 위험 감수 범위에 맞는지 확인하세요."
   },
-  "naverPreviewBtn": {
+  "previewAttachmentBtn": {
     "message": "첨부파일 미리보기"
+  },
+  "previewBtn": {
+    "message": "미리보기"
   },
   "viewerWindowLoading": {
     "message": "첨부파일을 불러오는 중…"

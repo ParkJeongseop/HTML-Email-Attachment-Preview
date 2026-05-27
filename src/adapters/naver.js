@@ -96,7 +96,7 @@
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = HEAP_BTN_CLASS;
-    btn.textContent = chrome.i18n.getMessage('naverPreviewBtn') || '첨부파일 미리보기';
+    btn.textContent = chrome.i18n.getMessage('previewAttachmentBtn') || '첨부파일 미리보기';
     btn.addEventListener('click', (e) => onPreviewClick(chip, e));
     // Place it before the download/MYBOX/delete cluster so it reads
     // left-to-right like the PDF preview button does.

@@ -18,8 +18,8 @@ The extension popup also offers an explicit opt-in **auto-allow** toggle: when o
 ## Supported mail services
 
 - Gmail ✅
-
-Naver and Daum support is planned. The current adapter files for those services are placeholders only and are not registered in the manifest yet.
+- Naver Mail ✅
+- Daum Mail ✅
 
 ## Tested mail patterns (Gmail)
 
@@ -39,7 +39,6 @@ bash publish.sh
 ## TODO before first release
 
 - [ ] Add extension icons (16/48/128) and reference them in `manifest.json`
-- [ ] Naver/Daum adapters — verify chip selectors and download URL extraction against the live DOM, then re-enable in `manifest.json`
 
 ## License
 

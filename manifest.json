@@ -17,7 +17,9 @@
   "host_permissions": [
     "https://mail.google.com/*",
     "https://mail.naver.com/*",
-    "https://download.mail.naver.com/*"
+    "https://download.mail.naver.com/*",
+    "https://mail.daum.net/*",
+    "https://cmail.daum.net/*"
   ],
   "content_scripts": [
     {
@@ -45,6 +47,19 @@
       ],
       "css": ["src/styles/common.css"],
       "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://mail.daum.net/*"],
+      "js": [
+        "src/lib/sender-extract.js",
+        "src/lib/settings.js",
+        "src/lib/whitelist.js",
+        "src/lib/banner.js",
+        "src/lib/viewer.js",
+        "src/adapters/daum.js"
+      ],
+      "css": ["src/styles/common.css"],
+      "run_at": "document_idle"
     }
   ],
   "sandbox": {
@@ -61,7 +76,8 @@
       ],
       "matches": [
         "https://mail.google.com/*",
-        "https://mail.naver.com/*"
+        "https://mail.naver.com/*",
+        "https://mail.daum.net/*"
       ]
     }
   ],
