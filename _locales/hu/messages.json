@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "HTML e-mail mellékletek előnézete" },
+  "extensionDescription": { "message": "HTML e-mail mellékletek megtekintése közvetlenül — letöltés nélkül. Feladónkénti engedélyezési listával." },
+  "actionTitle": { "message": "HTML e-mail mellékletek előnézete" },
+  "bannerTitle": { "message": "Megjeleníti ezt a HTML mellékletet?" },
+  "bannerSender": {
+    "message": "Feladó: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Megjelenítés egyszer" },
+  "bannerAlways": { "message": "Mindig megbízható feladó" },
+  "bannerDismiss": { "message": "Elvetés" },
+  "popupTitle": { "message": "HTML e-mail mellékletek előnézete" },
+  "popupSendersHeading": { "message": "Megbízható feladók" },
+  "popupSendersInactive": { "message": "Az automatikus engedélyezés be van kapcsolva, így a feladólista nem használt. Kapcsold ki a feladók kezeléséhez." },
+  "popupEmpty": { "message": "Még nincsenek megbízható feladók. Akkor adódnak hozzá, ha a banneren a \"Mindig megbízható feladó\" lehetőséget választod." },
+  "popupRemove": { "message": "Eltávolítás" },
+  "settingsAutoAllowLabel": { "message": "Minden HTML melléklet automatikus megjelenítése" },
+  "settingsAutoAllowWarning": { "message": "Minden HTML melléklet kérdés nélkül megjelenik. Továbbra is sandbox bővítményoldalon belül futnak átláthatatlan eredettel, de győződj meg róla, hogy ez egyezik a kockázati tűréseddel." },
+  "previewAttachmentBtn": { "message": "Melléklet előnézete" },
+  "previewBtn": { "message": "Előnézet" },
+  "viewerWindowLoading": { "message": "Melléklet betöltése…" },
+  "viewerWindowErrorTitle": { "message": "Nem tekinthető meg" },
+  "viewerWindowMissingUrl": { "message": "Nem lett megadva melléklet URL." },
+  "viewerWindowPrint": { "message": "Nyomtatás" }
+}

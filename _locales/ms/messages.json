@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Pratonton Lampiran HTML E-mel" },
+  "extensionDescription": { "message": "Pratonton lampiran HTML e-mel terus — tanpa muat turun. Dengan senarai izin per pengirim." },
+  "actionTitle": { "message": "Pratonton Lampiran HTML E-mel" },
+  "bannerTitle": { "message": "Paparkan lampiran HTML ini?" },
+  "bannerSender": {
+    "message": "Pengirim: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Papar sekali" },
+  "bannerAlways": { "message": "Sentiasa percaya pengirim ini" },
+  "bannerDismiss": { "message": "Tutup" },
+  "popupTitle": { "message": "Pratonton Lampiran HTML E-mel" },
+  "popupSendersHeading": { "message": "Pengirim dipercayai" },
+  "popupSendersInactive": { "message": "Izin automatik dihidupkan, jadi senarai pengirim tidak digunakan. Matikan untuk menguruskan pengirim." },
+  "popupEmpty": { "message": "Belum ada pengirim dipercayai. Mereka akan ditambah apabila anda pilih \"Sentiasa percaya pengirim ini\" pada sepanduk." },
+  "popupRemove": { "message": "Buang" },
+  "settingsAutoAllowLabel": { "message": "Paparkan semua lampiran HTML secara automatik" },
+  "settingsAutoAllowWarning": { "message": "Setiap lampiran HTML akan dipaparkan tanpa bertanya. Ia masih berjalan di dalam halaman sambungan kotak pasir dengan asal yang legap, tetapi pastikan ini sepadan dengan toleransi risiko anda." },
+  "previewAttachmentBtn": { "message": "Pratonton lampiran" },
+  "previewBtn": { "message": "Pratonton" },
+  "viewerWindowLoading": { "message": "Memuatkan lampiran…" },
+  "viewerWindowErrorTitle": { "message": "Tidak boleh dipratonton" },
+  "viewerWindowMissingUrl": { "message": "Tiada URL lampiran disediakan." },
+  "viewerWindowPrint": { "message": "Cetak" }
+}

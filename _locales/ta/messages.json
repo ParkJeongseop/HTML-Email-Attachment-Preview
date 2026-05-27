@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "மின்னஞ்சல் HTML இணைப்பு முன்னோட்டம்" },
+  "extensionDescription": { "message": "மின்னஞ்சலின் HTML இணைப்புகளை நேரடியாக முன்னோட்டம் பாருங்கள் — பதிவிறக்கம் தேவையில்லை. அனுப்புநர் அடிப்படையிலான அனுமதி பட்டியலுடன்." },
+  "actionTitle": { "message": "மின்னஞ்சல் HTML இணைப்பு முன்னோட்டம்" },
+  "bannerTitle": { "message": "இந்த HTML இணைப்பைக் காட்ட வேண்டுமா?" },
+  "bannerSender": {
+    "message": "அனுப்புநர்: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "ஒரு முறை காட்டு" },
+  "bannerAlways": { "message": "இந்த அனுப்புநரை எப்போதும் நம்பு" },
+  "bannerDismiss": { "message": "மூடு" },
+  "popupTitle": { "message": "மின்னஞ்சல் HTML இணைப்பு முன்னோட்டம்" },
+  "popupSendersHeading": { "message": "நம்பகமான அனுப்புநர்கள்" },
+  "popupSendersInactive": { "message": "தானியங்கி-அனுமதி இயக்கத்தில் உள்ளது, எனவே அனுப்புநர் பட்டியல் பயன்படுத்தப்படவில்லை. அனுப்புநர்களை நிர்வகிக்க அதை அணைக்கவும்." },
+  "popupEmpty": { "message": "இன்னும் நம்பகமான அனுப்புநர்கள் இல்லை. பேனரில் \"இந்த அனுப்புநரை எப்போதும் நம்பு\" என்பதைத் தேர்ந்தெடுக்கும்போது சேர்க்கப்படும்." },
+  "popupRemove": { "message": "அகற்று" },
+  "settingsAutoAllowLabel": { "message": "அனைத்து HTML இணைப்புகளையும் தானாகக் காட்டு" },
+  "settingsAutoAllowWarning": { "message": "ஒவ்வொரு HTML இணைப்பும் கேட்காமல் காட்டப்படும். அவை இன்னும் ஒளிபுகா மூலத்துடன் sandbox நீட்சி பக்கத்தில் இயங்குகின்றன, ஆனால் இது உங்கள் ஆபத்து சகிப்புத்தன்மையுடன் பொருந்துகிறதா என்பதை உறுதிசெய்யவும்." },
+  "previewAttachmentBtn": { "message": "இணைப்பை முன்னோட்டம் பார்" },
+  "previewBtn": { "message": "முன்னோட்டம்" },
+  "viewerWindowLoading": { "message": "இணைப்பு ஏற்றப்படுகிறது…" },
+  "viewerWindowErrorTitle": { "message": "முன்னோட்டம் இயலாது" },
+  "viewerWindowMissingUrl": { "message": "இணைப்பு URL வழங்கப்படவில்லை." },
+  "viewerWindowPrint": { "message": "அச்சிடு" }
+}

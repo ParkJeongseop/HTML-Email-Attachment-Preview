@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Podgląd załączników HTML w emailu" },
+  "extensionDescription": { "message": "Podgląd załączników HTML w wiadomościach email — bez pobierania. Z listą zaufanych nadawców." },
+  "actionTitle": { "message": "Podgląd załączników HTML w emailu" },
+  "bannerTitle": { "message": "Wyrenderować ten załącznik HTML?" },
+  "bannerSender": {
+    "message": "Nadawca: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Pokaż raz" },
+  "bannerAlways": { "message": "Zawsze ufaj temu nadawcy" },
+  "bannerDismiss": { "message": "Odrzuć" },
+  "popupTitle": { "message": "Podgląd załączników HTML w emailu" },
+  "popupSendersHeading": { "message": "Zaufani nadawcy" },
+  "popupSendersInactive": { "message": "Automatyczne zezwalanie jest włączone, więc lista nadawców nie jest używana. Wyłącz, aby zarządzać nadawcami." },
+  "popupEmpty": { "message": "Brak zaufanych nadawców. Zostaną dodani, gdy wybierzesz \"Zawsze ufaj temu nadawcy\" w banerze." },
+  "popupRemove": { "message": "Usuń" },
+  "settingsAutoAllowLabel": { "message": "Automatycznie pokazuj wszystkie załączniki HTML" },
+  "settingsAutoAllowWarning": { "message": "Każdy załącznik HTML zostanie pokazany bez pytania. Nadal działają wewnątrz strony rozszerzenia w piaskownicy z nieprzejrzystym pochodzeniem, ale upewnij się, że odpowiada to Twojej tolerancji ryzyka." },
+  "previewAttachmentBtn": { "message": "Podgląd załącznika" },
+  "previewBtn": { "message": "Podgląd" },
+  "viewerWindowLoading": { "message": "Ładowanie załącznika…" },
+  "viewerWindowErrorTitle": { "message": "Nie można wyświetlić podglądu" },
+  "viewerWindowMissingUrl": { "message": "Nie podano adresu URL załącznika." },
+  "viewerWindowPrint": { "message": "Drukuj" }
+}

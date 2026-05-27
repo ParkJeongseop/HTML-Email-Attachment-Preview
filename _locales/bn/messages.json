@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "ইমেইল HTML সংযুক্তি প্রিভিউ" },
+  "extensionDescription": { "message": "ইমেইলের HTML সংযুক্তি সরাসরি প্রিভিউ করুন — ডাউনলোড লাগে না। প্রেরক-ভিত্তিক অনুমোদন তালিকা সহ।" },
+  "actionTitle": { "message": "ইমেইল HTML সংযুক্তি প্রিভিউ" },
+  "bannerTitle": { "message": "এই HTML সংযুক্তি প্রদর্শন করবেন?" },
+  "bannerSender": {
+    "message": "প্রেরক: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "একবার দেখান" },
+  "bannerAlways": { "message": "এই প্রেরককে সর্বদা বিশ্বাস করুন" },
+  "bannerDismiss": { "message": "বন্ধ" },
+  "popupTitle": { "message": "ইমেইল HTML সংযুক্তি প্রিভিউ" },
+  "popupSendersHeading": { "message": "বিশ্বস্ত প্রেরক" },
+  "popupSendersInactive": { "message": "স্বয়ংক্রিয় অনুমতি চালু, তাই প্রেরক তালিকা ব্যবহৃত হচ্ছে না। প্রেরক পরিচালনা করতে বন্ধ করুন।" },
+  "popupEmpty": { "message": "এখনো কোনো বিশ্বস্ত প্রেরক নেই। ব্যানারে \"এই প্রেরককে সর্বদা বিশ্বাস করুন\" বেছে নিলে তারা যোগ হবে।" },
+  "popupRemove": { "message": "সরান" },
+  "settingsAutoAllowLabel": { "message": "সমস্ত HTML সংযুক্তি স্বয়ংক্রিয়ভাবে প্রদর্শন করুন" },
+  "settingsAutoAllowWarning": { "message": "প্রতিটি HTML সংযুক্তি জিজ্ঞাসা ছাড়াই প্রদর্শিত হবে। তারা এখনও অস্বচ্ছ উৎস সহ sandbox এক্সটেনশন পৃষ্ঠার ভিতরে চলে, কিন্তু নিশ্চিত করুন এটি আপনার ঝুঁকি সহনশীলতার সাথে মেলে।" },
+  "previewAttachmentBtn": { "message": "সংযুক্তি প্রিভিউ" },
+  "previewBtn": { "message": "প্রিভিউ" },
+  "viewerWindowLoading": { "message": "সংযুক্তি লোড হচ্ছে…" },
+  "viewerWindowErrorTitle": { "message": "প্রিভিউ করা যাচ্ছে না" },
+  "viewerWindowMissingUrl": { "message": "কোনো সংযুক্তি URL প্রদান করা হয়নি।" },
+  "viewerWindowPrint": { "message": "প্রিন্ট" }
+}

@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "HTMLメール添付プレビュー" },
+  "extensionDescription": { "message": "HTMLメール添付ファイルをダウンロード不要でインライン表示。送信者ごとの許可リスト付き。" },
+  "actionTitle": { "message": "HTMLメール添付プレビュー" },
+  "bannerTitle": { "message": "このHTML添付を表示しますか？" },
+  "bannerSender": {
+    "message": "送信者: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "1回だけ表示" },
+  "bannerAlways": { "message": "この送信者を常に許可" },
+  "bannerDismiss": { "message": "閉じる" },
+  "popupTitle": { "message": "HTMLメール添付プレビュー" },
+  "popupSendersHeading": { "message": "信頼する送信者" },
+  "popupSendersInactive": { "message": "自動許可がオンのため、送信者リストは使用されません。オフにすると管理できます。" },
+  "popupEmpty": { "message": "信頼する送信者はまだありません。バナーで「この送信者を常に許可」を選択すると追加されます。" },
+  "popupRemove": { "message": "削除" },
+  "settingsAutoAllowLabel": { "message": "すべてのHTML添付を自動表示" },
+  "settingsAutoAllowWarning": { "message": "確認なしですべてのHTML添付が表示されます。引き続き不透明オリジンのサンドボックス拡張ページ内で実行されますが、リスク許容度と合っているか確認してください。" },
+  "previewAttachmentBtn": { "message": "添付ファイルをプレビュー" },
+  "previewBtn": { "message": "プレビュー" },
+  "viewerWindowLoading": { "message": "添付ファイルを読み込み中…" },
+  "viewerWindowErrorTitle": { "message": "プレビューできません" },
+  "viewerWindowMissingUrl": { "message": "添付ファイルのURLが指定されていません。" },
+  "viewerWindowPrint": { "message": "印刷" }
+}

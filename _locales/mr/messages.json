@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "ईमेल HTML संलग्नक पूर्वावलोकन" },
+  "extensionDescription": { "message": "ईमेलची HTML संलग्नके थेट पूर्वावलोकन करा — डाउनलोडची गरज नाही. प्रेषक-आधारित अनुमती यादीसह." },
+  "actionTitle": { "message": "ईमेल HTML संलग्नक पूर्वावलोकन" },
+  "bannerTitle": { "message": "हे HTML संलग्नक दाखवायचे?" },
+  "bannerSender": {
+    "message": "प्रेषक: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "एकदा दाखवा" },
+  "bannerAlways": { "message": "या प्रेषकावर नेहमी विश्वास ठेवा" },
+  "bannerDismiss": { "message": "बंद" },
+  "popupTitle": { "message": "ईमेल HTML संलग्नक पूर्वावलोकन" },
+  "popupSendersHeading": { "message": "विश्वासू प्रेषक" },
+  "popupSendersInactive": { "message": "स्वयं-अनुमती चालू आहे, त्यामुळे प्रेषक यादी वापरली जात नाही. प्रेषक व्यवस्थापित करण्यासाठी बंद करा." },
+  "popupEmpty": { "message": "अद्याप कोणतेही विश्वासू प्रेषक नाहीत. बॅनरवर \"या प्रेषकावर नेहमी विश्वास ठेवा\" निवडल्यावर ते जोडले जातील." },
+  "popupRemove": { "message": "काढून टाका" },
+  "settingsAutoAllowLabel": { "message": "सर्व HTML संलग्नके स्वयंचलितपणे दाखवा" },
+  "settingsAutoAllowWarning": { "message": "प्रत्येक HTML संलग्नक न विचारता दाखवले जाईल. ते अजूनही अपारदर्शक मूळ असलेल्या sandbox विस्तार पृष्ठामध्ये चालतात, परंतु हे तुमच्या जोखीम सहनशीलतेशी जुळते का याची खात्री करा." },
+  "previewAttachmentBtn": { "message": "संलग्नक पूर्वावलोकन" },
+  "previewBtn": { "message": "पूर्वावलोकन" },
+  "viewerWindowLoading": { "message": "संलग्नक लोड होत आहे…" },
+  "viewerWindowErrorTitle": { "message": "पूर्वावलोकन शक्य नाही" },
+  "viewerWindowMissingUrl": { "message": "कोणताही संलग्नक URL दिला नाही." },
+  "viewerWindowPrint": { "message": "मुद्रित करा" }
+}

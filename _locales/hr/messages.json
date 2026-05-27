@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Pregled HTML privitaka e-pošte" },
+  "extensionDescription": { "message": "Pregledajte HTML privitke e-pošte izravno — bez preuzimanja. S popisom dopuštenih pošiljatelja." },
+  "actionTitle": { "message": "Pregled HTML privitaka e-pošte" },
+  "bannerTitle": { "message": "Prikazati ovaj HTML privitak?" },
+  "bannerSender": {
+    "message": "Pošiljatelj: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Prikaži jednom" },
+  "bannerAlways": { "message": "Uvijek vjeruj ovom pošiljatelju" },
+  "bannerDismiss": { "message": "Odbaci" },
+  "popupTitle": { "message": "Pregled HTML privitaka e-pošte" },
+  "popupSendersHeading": { "message": "Pouzdani pošiljatelji" },
+  "popupSendersInactive": { "message": "Automatsko dopuštenje je uključeno, pa se popis pošiljatelja ne koristi. Isključite ga za upravljanje pošiljateljima." },
+  "popupEmpty": { "message": "Još nema pouzdanih pošiljatelja. Bit će dodani kada odaberete \"Uvijek vjeruj ovom pošiljatelju\" na banneru." },
+  "popupRemove": { "message": "Ukloni" },
+  "settingsAutoAllowLabel": { "message": "Automatski prikaži sve HTML privitke" },
+  "settingsAutoAllowWarning": { "message": "Svaki HTML privitak prikazat će se bez pitanja. I dalje se izvršavaju unutar stranice proširenja u sandboxu s neprozirnim izvorom, ali provjerite odgovara li to vašoj toleranciji rizika." },
+  "previewAttachmentBtn": { "message": "Pregled privitka" },
+  "previewBtn": { "message": "Pregled" },
+  "viewerWindowLoading": { "message": "Učitavanje privitka…" },
+  "viewerWindowErrorTitle": { "message": "Pregled nije moguć" },
+  "viewerWindowMissingUrl": { "message": "URL privitka nije naveden." },
+  "viewerWindowPrint": { "message": "Ispis" }
+}

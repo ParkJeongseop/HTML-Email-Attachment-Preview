@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Anteprima allegati HTML email" },
+  "extensionDescription": { "message": "Anteprima inline degli allegati HTML delle email — senza download. Con lista mittenti consentiti." },
+  "actionTitle": { "message": "Anteprima allegati HTML email" },
+  "bannerTitle": { "message": "Visualizzare questo allegato HTML?" },
+  "bannerSender": {
+    "message": "Mittente: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Visualizza una volta" },
+  "bannerAlways": { "message": "Considera sempre attendibile questo mittente" },
+  "bannerDismiss": { "message": "Ignora" },
+  "popupTitle": { "message": "Anteprima allegati HTML email" },
+  "popupSendersHeading": { "message": "Mittenti attendibili" },
+  "popupSendersInactive": { "message": "L'autorizzazione automatica è attiva, quindi l'elenco mittenti non viene usato. Disattivala per gestire i mittenti." },
+  "popupEmpty": { "message": "Nessun mittente attendibile. Verranno aggiunti quando scegli \"Considera sempre attendibile questo mittente\" nel banner." },
+  "popupRemove": { "message": "Rimuovi" },
+  "settingsAutoAllowLabel": { "message": "Visualizza automaticamente tutti gli allegati HTML" },
+  "settingsAutoAllowWarning": { "message": "Tutti gli allegati HTML verranno visualizzati senza chiedere. Vengono comunque eseguiti in una pagina dell'estensione sandbox con origine opaca, ma assicurati che corrisponda al tuo livello di rischio accettabile." },
+  "previewAttachmentBtn": { "message": "Anteprima allegato" },
+  "previewBtn": { "message": "Anteprima" },
+  "viewerWindowLoading": { "message": "Caricamento allegato…" },
+  "viewerWindowErrorTitle": { "message": "Impossibile mostrare l'anteprima" },
+  "viewerWindowMissingUrl": { "message": "URL dell'allegato non fornito." },
+  "viewerWindowPrint": { "message": "Stampa" }
+}

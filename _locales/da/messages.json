@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Forhåndsvisning af HTML-e-mailvedhæftninger" },
+  "extensionDescription": { "message": "Forhåndsvis HTML-vedhæftninger i e-mail direkte — uden download. Med tilladelsesliste pr. afsender." },
+  "actionTitle": { "message": "Forhåndsvisning af HTML-e-mailvedhæftninger" },
+  "bannerTitle": { "message": "Vis denne HTML-vedhæftning?" },
+  "bannerSender": {
+    "message": "Afsender: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Vis én gang" },
+  "bannerAlways": { "message": "Stol altid på denne afsender" },
+  "bannerDismiss": { "message": "Afvis" },
+  "popupTitle": { "message": "Forhåndsvisning af HTML-e-mailvedhæftninger" },
+  "popupSendersHeading": { "message": "Betroede afsendere" },
+  "popupSendersInactive": { "message": "Automatisk tilladelse er slået til, så afsenderlisten bruges ikke. Slå den fra for at administrere afsendere." },
+  "popupEmpty": { "message": "Ingen betroede afsendere endnu. De tilføjes, når du vælger \"Stol altid på denne afsender\" på banneret." },
+  "popupRemove": { "message": "Fjern" },
+  "settingsAutoAllowLabel": { "message": "Vis automatisk alle HTML-vedhæftninger" },
+  "settingsAutoAllowWarning": { "message": "Hver HTML-vedhæftning vises uden at spørge. De kører stadig inde i en sandkasse-udvidelsesside med uigennemsigtig oprindelse, men sørg for, at det stemmer overens med din risikotolerance." },
+  "previewAttachmentBtn": { "message": "Vis vedhæftning" },
+  "previewBtn": { "message": "Vis" },
+  "viewerWindowLoading": { "message": "Indlæser vedhæftning…" },
+  "viewerWindowErrorTitle": { "message": "Kan ikke vise" },
+  "viewerWindowMissingUrl": { "message": "Ingen vedhæftnings-URL angivet." },
+  "viewerWindowPrint": { "message": "Udskriv" }
+}

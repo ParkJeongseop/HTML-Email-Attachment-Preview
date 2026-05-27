@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Aperçu des pièces jointes HTML" },
+  "extensionDescription": { "message": "Prévisualisez les pièces jointes HTML directement dans votre messagerie — sans téléchargement. Avec liste d'expéditeurs autorisés." },
+  "actionTitle": { "message": "Aperçu des pièces jointes HTML" },
+  "bannerTitle": { "message": "Afficher cette pièce jointe HTML ?" },
+  "bannerSender": {
+    "message": "Expéditeur : $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Afficher une fois" },
+  "bannerAlways": { "message": "Toujours faire confiance à cet expéditeur" },
+  "bannerDismiss": { "message": "Ignorer" },
+  "popupTitle": { "message": "Aperçu des pièces jointes HTML" },
+  "popupSendersHeading": { "message": "Expéditeurs de confiance" },
+  "popupSendersInactive": { "message": "L'autorisation automatique est activée, la liste d'expéditeurs n'est donc pas utilisée. Désactivez-la pour gérer les expéditeurs." },
+  "popupEmpty": { "message": "Aucun expéditeur de confiance pour l'instant. Ils seront ajoutés lorsque vous choisirez \"Toujours faire confiance à cet expéditeur\" sur la bannière." },
+  "popupRemove": { "message": "Supprimer" },
+  "settingsAutoAllowLabel": { "message": "Afficher automatiquement toutes les pièces jointes HTML" },
+  "settingsAutoAllowWarning": { "message": "Toutes les pièces jointes HTML s'afficheront sans demande. Elles s'exécutent toujours dans une page d'extension en bac à sable avec une origine opaque, mais assurez-vous que cela correspond à votre tolérance au risque." },
+  "previewAttachmentBtn": { "message": "Prévisualiser la pièce jointe" },
+  "previewBtn": { "message": "Aperçu" },
+  "viewerWindowLoading": { "message": "Chargement de la pièce jointe…" },
+  "viewerWindowErrorTitle": { "message": "Aperçu impossible" },
+  "viewerWindowMissingUrl": { "message": "Aucune URL de pièce jointe fournie." },
+  "viewerWindowPrint": { "message": "Imprimer" }
+}

@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "የኢሜይል HTML ተያያዥ ቅድመ-ዕይታ" },
+  "extensionDescription": { "message": "የኢሜይል HTML ተያያዦችን በቀጥታ ይመልከቱ — ማውረድ አያስፈልግም። በላኪ ላይ የተመሰረተ የተፈቀደ ዝርዝር ጋር።" },
+  "actionTitle": { "message": "የኢሜይል HTML ተያያዥ ቅድመ-ዕይታ" },
+  "bannerTitle": { "message": "ይህን HTML ተያያዥ ያሳዩ?" },
+  "bannerSender": {
+    "message": "ላኪ: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "አንድ ጊዜ አሳይ" },
+  "bannerAlways": { "message": "ይህን ላኪ ሁልጊዜ እመኑ" },
+  "bannerDismiss": { "message": "ዝጋ" },
+  "popupTitle": { "message": "የኢሜይል HTML ተያያዥ ቅድመ-ዕይታ" },
+  "popupSendersHeading": { "message": "የታመኑ ላኪዎች" },
+  "popupSendersInactive": { "message": "ራስ-ሰር-ፈቃድ በርቷል፣ ስለዚህ የላኪ ዝርዝር አይጠቀምም። ለማስተዳደር ያጥፉት።" },
+  "popupEmpty": { "message": "ገና የታመኑ ላኪዎች የሉም። በባነር \"ይህን ላኪ ሁልጊዜ እመኑ\" ሲመርጡ ይታከላሉ።" },
+  "popupRemove": { "message": "አስወግድ" },
+  "settingsAutoAllowLabel": { "message": "ሁሉንም HTML ተያያዦች በራስ-ሰር አሳይ" },
+  "settingsAutoAllowWarning": { "message": "እያንዳንዱ HTML ተያያዥ ሳይጠይቅ ይታያል። አሁንም በማይታይ ምንጭ ባለው የsandbox ቅጥያ ገጽ ውስጥ ይሰራሉ፣ ግን ይህ ከእርስዎ የስጋት መቻቻል ጋር መዛመዱን ያረጋግጡ።" },
+  "previewAttachmentBtn": { "message": "ተያያዥ ቅድመ-ዕይታ" },
+  "previewBtn": { "message": "ቅድመ-ዕይታ" },
+  "viewerWindowLoading": { "message": "ተያያዥ በመጫን ላይ…" },
+  "viewerWindowErrorTitle": { "message": "ቅድመ-ዕይታ አይቻልም" },
+  "viewerWindowMissingUrl": { "message": "የተያያዥ URL አልቀረበም።" },
+  "viewerWindowPrint": { "message": "አትም" }
+}

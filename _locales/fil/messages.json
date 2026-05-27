@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Preview ng HTML Email Attachment" },
+  "extensionDescription": { "message": "I-preview ang HTML attachments ng email nang direkta — walang kailangang i-download. May per-sender allowlist." },
+  "actionTitle": { "message": "Preview ng HTML Email Attachment" },
+  "bannerTitle": { "message": "I-render ang HTML attachment na ito?" },
+  "bannerSender": {
+    "message": "Nagpadala: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "I-render minsan" },
+  "bannerAlways": { "message": "Palaging pagkatiwalaan ang nagpadalang ito" },
+  "bannerDismiss": { "message": "Isara" },
+  "popupTitle": { "message": "Preview ng HTML Email Attachment" },
+  "popupSendersHeading": { "message": "Mga pinagkakatiwalaang nagpadala" },
+  "popupSendersInactive": { "message": "Naka-on ang auto-allow, kaya hindi ginagamit ang listahan ng nagpadala. I-off para pamahalaan ang mga nagpadala." },
+  "popupEmpty": { "message": "Wala pang pinagkakatiwalaang nagpadala. Idaragdag sila kapag pinili mo ang \"Palaging pagkatiwalaan ang nagpadalang ito\" sa banner." },
+  "popupRemove": { "message": "Alisin" },
+  "settingsAutoAllowLabel": { "message": "Awtomatikong i-render ang lahat ng HTML attachment" },
+  "settingsAutoAllowWarning": { "message": "Lahat ng HTML attachment ay maipapakita nang walang tanong. Patuloy silang tumatakbo sa loob ng sandbox extension page na may opaque origin, ngunit siguraduhing tugma ito sa antas ng risk na tinatanggap mo." },
+  "previewAttachmentBtn": { "message": "Preview ang attachment" },
+  "previewBtn": { "message": "Preview" },
+  "viewerWindowLoading": { "message": "Naglo-load ng attachment…" },
+  "viewerWindowErrorTitle": { "message": "Hindi ma-preview" },
+  "viewerWindowMissingUrl": { "message": "Walang ibinigay na URL ng attachment." },
+  "viewerWindowPrint": { "message": "I-print" }
+}

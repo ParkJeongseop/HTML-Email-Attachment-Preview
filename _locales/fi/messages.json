@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "HTML-sähköpostiliitteiden esikatselu" },
+  "extensionDescription": { "message": "Esikatsele HTML-sähköpostiliitteitä suoraan — ei latausta. Lähettäjäkohtaisella sallittujen luettelolla." },
+  "actionTitle": { "message": "HTML-sähköpostiliitteiden esikatselu" },
+  "bannerTitle": { "message": "Näytetäänkö tämä HTML-liite?" },
+  "bannerSender": {
+    "message": "Lähettäjä: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Näytä kerran" },
+  "bannerAlways": { "message": "Luota aina tähän lähettäjään" },
+  "bannerDismiss": { "message": "Hylkää" },
+  "popupTitle": { "message": "HTML-sähköpostiliitteiden esikatselu" },
+  "popupSendersHeading": { "message": "Luotetut lähettäjät" },
+  "popupSendersInactive": { "message": "Automaattinen sallinta on käytössä, joten lähettäjälistaa ei käytetä. Poista se käytöstä hallitaksesi lähettäjiä." },
+  "popupEmpty": { "message": "Ei luotettuja lähettäjiä vielä. Heidät lisätään, kun valitset bannerista \"Luota aina tähän lähettäjään\"." },
+  "popupRemove": { "message": "Poista" },
+  "settingsAutoAllowLabel": { "message": "Näytä kaikki HTML-liitteet automaattisesti" },
+  "settingsAutoAllowWarning": { "message": "Jokainen HTML-liite näytetään kysymättä. Ne suoritetaan edelleen hiekkalaatikon laajennussivulla läpinäkymättömällä alkuperällä, mutta varmista, että tämä vastaa riskinsietokykyäsi." },
+  "previewAttachmentBtn": { "message": "Esikatsele liitettä" },
+  "previewBtn": { "message": "Esikatselu" },
+  "viewerWindowLoading": { "message": "Ladataan liitettä…" },
+  "viewerWindowErrorTitle": { "message": "Esikatselu ei onnistu" },
+  "viewerWindowMissingUrl": { "message": "Liitteen URL-osoitetta ei annettu." },
+  "viewerWindowPrint": { "message": "Tulosta" }
+}

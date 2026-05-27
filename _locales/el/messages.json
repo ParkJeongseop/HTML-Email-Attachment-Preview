@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Προεπισκόπηση HTML συνημμένων email" },
+  "extensionDescription": { "message": "Προεπισκόπηση HTML συνημμένων email απευθείας — χωρίς λήψη. Με λίστα επιτρεπόμενων αποστολέων." },
+  "actionTitle": { "message": "Προεπισκόπηση HTML συνημμένων email" },
+  "bannerTitle": { "message": "Εμφάνιση αυτού του HTML συνημμένου;" },
+  "bannerSender": {
+    "message": "Αποστολέας: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Εμφάνιση μία φορά" },
+  "bannerAlways": { "message": "Να εμπιστεύεσαι πάντα αυτόν τον αποστολέα" },
+  "bannerDismiss": { "message": "Απόρριψη" },
+  "popupTitle": { "message": "Προεπισκόπηση HTML συνημμένων email" },
+  "popupSendersHeading": { "message": "Έμπιστοι αποστολείς" },
+  "popupSendersInactive": { "message": "Η αυτόματη άδεια είναι ενεργοποιημένη, οπότε η λίστα αποστολέων δεν χρησιμοποιείται. Απενεργοποιήστε την για να διαχειριστείτε αποστολείς." },
+  "popupEmpty": { "message": "Δεν υπάρχουν ακόμη έμπιστοι αποστολείς. Θα προστεθούν όταν επιλέξετε «Να εμπιστεύεσαι πάντα αυτόν τον αποστολέα» στο banner." },
+  "popupRemove": { "message": "Αφαίρεση" },
+  "settingsAutoAllowLabel": { "message": "Αυτόματη εμφάνιση όλων των HTML συνημμένων" },
+  "settingsAutoAllowWarning": { "message": "Κάθε HTML συνημμένο θα εμφανίζεται χωρίς ερώτηση. Εξακολουθούν να εκτελούνται μέσα σε σελίδα επέκτασης sandbox με αδιαφανή προέλευση, αλλά βεβαιωθείτε ότι αυτό ταιριάζει με την ανοχή ρίσκου σας." },
+  "previewAttachmentBtn": { "message": "Προεπισκόπηση συνημμένου" },
+  "previewBtn": { "message": "Προεπισκόπηση" },
+  "viewerWindowLoading": { "message": "Φόρτωση συνημμένου…" },
+  "viewerWindowErrorTitle": { "message": "Αδύνατη η προεπισκόπηση" },
+  "viewerWindowMissingUrl": { "message": "Δεν δόθηκε URL συνημμένου." },
+  "viewerWindowPrint": { "message": "Εκτύπωση" }
+}

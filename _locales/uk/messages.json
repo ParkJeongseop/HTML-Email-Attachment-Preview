@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Перегляд HTML-вкладень електронної пошти" },
+  "extensionDescription": { "message": "Переглядайте HTML-вкладення електронної пошти безпосередньо — без завантаження. Зі списком дозволених відправників." },
+  "actionTitle": { "message": "Перегляд HTML-вкладень електронної пошти" },
+  "bannerTitle": { "message": "Відобразити це HTML-вкладення?" },
+  "bannerSender": {
+    "message": "Відправник: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Показати один раз" },
+  "bannerAlways": { "message": "Завжди довіряти цьому відправнику" },
+  "bannerDismiss": { "message": "Закрити" },
+  "popupTitle": { "message": "Перегляд HTML-вкладень електронної пошти" },
+  "popupSendersHeading": { "message": "Довірені відправники" },
+  "popupSendersInactive": { "message": "Автодозвіл увімкнено, тож список відправників не використовується. Вимкніть його, щоб керувати відправниками." },
+  "popupEmpty": { "message": "Поки немає довірених відправників. Вони будуть додані, коли ви виберете \"Завжди довіряти цьому відправнику\" на банері." },
+  "popupRemove": { "message": "Видалити" },
+  "settingsAutoAllowLabel": { "message": "Автоматично показувати всі HTML-вкладення" },
+  "settingsAutoAllowWarning": { "message": "Кожне HTML-вкладення відображатиметься без запиту. Вони все одно виконуються всередині сторінки розширення в пісочниці з непрозорим походженням, але переконайтеся, що це відповідає вашій толерантності до ризику." },
+  "previewAttachmentBtn": { "message": "Перегляд вкладення" },
+  "previewBtn": { "message": "Перегляд" },
+  "viewerWindowLoading": { "message": "Завантаження вкладення…" },
+  "viewerWindowErrorTitle": { "message": "Не вдається переглянути" },
+  "viewerWindowMissingUrl": { "message": "URL вкладення не надано." },
+  "viewerWindowPrint": { "message": "Друк" }
+}

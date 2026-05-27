@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "ఇమెయిల్ HTML జోడింపు ముందస్తు వీక్షణ" },
+  "extensionDescription": { "message": "ఇమెయిల్‌లోని HTML జోడింపులను నేరుగా ముందస్తు వీక్షణ చేయండి — డౌన్‌లోడ్ అవసరం లేదు. పంపినవారి ఆధారిత అనుమతి జాబితాతో." },
+  "actionTitle": { "message": "ఇమెయిల్ HTML జోడింపు ముందస్తు వీక్షణ" },
+  "bannerTitle": { "message": "ఈ HTML జోడింపును చూపించాలా?" },
+  "bannerSender": {
+    "message": "పంపినవారు: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "ఒకసారి చూపించు" },
+  "bannerAlways": { "message": "ఈ పంపినవారిని ఎల్లప్పుడూ నమ్ముకో" },
+  "bannerDismiss": { "message": "మూసివేయి" },
+  "popupTitle": { "message": "ఇమెయిల్ HTML జోడింపు ముందస్తు వీక్షణ" },
+  "popupSendersHeading": { "message": "విశ్వసనీయ పంపినవారు" },
+  "popupSendersInactive": { "message": "ఆటో-అనుమతి ఆన్‌లో ఉంది, కాబట్టి పంపినవారి జాబితా ఉపయోగించబడదు. పంపినవారిని నిర్వహించడానికి దాన్ని ఆఫ్ చేయండి." },
+  "popupEmpty": { "message": "ఇంకా విశ్వసనీయ పంపినవారు లేరు. బ్యానర్‌లో \"ఈ పంపినవారిని ఎల్లప్పుడూ నమ్ముకో\" ఎంచుకున్నప్పుడు జోడించబడతారు." },
+  "popupRemove": { "message": "తీసివేయి" },
+  "settingsAutoAllowLabel": { "message": "అన్ని HTML జోడింపులను స్వయంచాలకంగా చూపించు" },
+  "settingsAutoAllowWarning": { "message": "ప్రతి HTML జోడింపు అడగకుండా చూపబడుతుంది. అవి ఇంకా అస్పష్ట మూలంతో sandbox పొడిగింపు పేజీలో రన్ అవుతాయి, కానీ ఇది మీ రిస్క్ సహనశీలతతో సరిపోతుందో నిర్ధారించుకోండి." },
+  "previewAttachmentBtn": { "message": "జోడింపును ముందస్తు వీక్షణ" },
+  "previewBtn": { "message": "ముందస్తు వీక్షణ" },
+  "viewerWindowLoading": { "message": "జోడింపు లోడ్ అవుతోంది…" },
+  "viewerWindowErrorTitle": { "message": "ముందస్తు వీక్షణ సాధ్యం కాదు" },
+  "viewerWindowMissingUrl": { "message": "జోడింపు URL అందించబడలేదు." },
+  "viewerWindowPrint": { "message": "ప్రింట్" }
+}

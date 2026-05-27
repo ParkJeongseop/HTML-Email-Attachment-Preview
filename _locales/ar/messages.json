@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "معاينة مرفقات HTML للبريد الإلكتروني" },
+  "extensionDescription": { "message": "معاينة مرفقات HTML للبريد الإلكتروني مباشرة بدون تنزيل. مع قائمة سماح حسب المرسل." },
+  "actionTitle": { "message": "معاينة مرفقات HTML للبريد الإلكتروني" },
+  "bannerTitle": { "message": "هل تريد عرض مرفق HTML هذا؟" },
+  "bannerSender": {
+    "message": "المرسل: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "عرض مرة واحدة" },
+  "bannerAlways": { "message": "الوثوق بهذا المرسل دائماً" },
+  "bannerDismiss": { "message": "تجاهل" },
+  "popupTitle": { "message": "معاينة مرفقات HTML للبريد الإلكتروني" },
+  "popupSendersHeading": { "message": "المرسلون الموثوقون" },
+  "popupSendersInactive": { "message": "السماح التلقائي مفعّل، لذا لا تُستخدم قائمة المرسلين. أوقفه لإدارة المرسلين." },
+  "popupEmpty": { "message": "لا يوجد مرسلون موثوقون بعد. سيُضافون عند اختيار \"الوثوق بهذا المرسل دائماً\" في الشريط." },
+  "popupRemove": { "message": "إزالة" },
+  "settingsAutoAllowLabel": { "message": "عرض جميع مرفقات HTML تلقائياً" },
+  "settingsAutoAllowWarning": { "message": "سيتم عرض كل مرفق HTML بدون سؤال. لا تزال تعمل داخل صفحة امتداد محصّنة بأصل غير شفاف، لكن تأكد من أن ذلك يتماشى مع مستوى المخاطرة الذي تقبله." },
+  "previewAttachmentBtn": { "message": "معاينة المرفق" },
+  "previewBtn": { "message": "معاينة" },
+  "viewerWindowLoading": { "message": "جارٍ تحميل المرفق…" },
+  "viewerWindowErrorTitle": { "message": "لا يمكن المعاينة" },
+  "viewerWindowMissingUrl": { "message": "لم يتم توفير URL للمرفق." },
+  "viewerWindowPrint": { "message": "طباعة" }
+}

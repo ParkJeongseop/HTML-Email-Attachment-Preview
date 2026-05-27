@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "HTML ईमेल अनुलग्नक पूर्वावलोकन" },
+  "extensionDescription": { "message": "HTML ईमेल अनुलग्नकों का सीधे पूर्वावलोकन करें — डाउनलोड की आवश्यकता नहीं। प्रति-प्रेषक अनुमति सूची के साथ।" },
+  "actionTitle": { "message": "HTML ईमेल अनुलग्नक पूर्वावलोकन" },
+  "bannerTitle": { "message": "इस HTML अनुलग्नक को प्रदर्शित करें?" },
+  "bannerSender": {
+    "message": "प्रेषक: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "एक बार दिखाएं" },
+  "bannerAlways": { "message": "इस प्रेषक पर हमेशा भरोसा करें" },
+  "bannerDismiss": { "message": "बंद करें" },
+  "popupTitle": { "message": "HTML ईमेल अनुलग्नक पूर्वावलोकन" },
+  "popupSendersHeading": { "message": "विश्वसनीय प्रेषक" },
+  "popupSendersInactive": { "message": "स्वतः-अनुमति चालू है, इसलिए प्रेषक सूची उपयोग नहीं की जाती। प्रेषकों को प्रबंधित करने के लिए इसे बंद करें।" },
+  "popupEmpty": { "message": "अभी तक कोई विश्वसनीय प्रेषक नहीं। जब आप बैनर पर \"इस प्रेषक पर हमेशा भरोसा करें\" चुनेंगे तब वे जुड़ जाएंगे।" },
+  "popupRemove": { "message": "हटाएं" },
+  "settingsAutoAllowLabel": { "message": "सभी HTML अनुलग्नक स्वतः दिखाएं" },
+  "settingsAutoAllowWarning": { "message": "हर HTML अनुलग्नक बिना पूछे दिखाया जाएगा। वे फिर भी अपारदर्शी मूल वाले sandbox एक्सटेंशन पेज के अंदर चलते हैं, लेकिन सुनिश्चित करें कि यह आपकी जोखिम सहनशीलता से मेल खाता है।" },
+  "previewAttachmentBtn": { "message": "अनुलग्नक पूर्वावलोकन" },
+  "previewBtn": { "message": "पूर्वावलोकन" },
+  "viewerWindowLoading": { "message": "अनुलग्नक लोड हो रहा है…" },
+  "viewerWindowErrorTitle": { "message": "पूर्वावलोकन नहीं हो सकता" },
+  "viewerWindowMissingUrl": { "message": "कोई अनुलग्नक URL प्रदान नहीं किया गया।" },
+  "viewerWindowPrint": { "message": "प्रिंट" }
+}

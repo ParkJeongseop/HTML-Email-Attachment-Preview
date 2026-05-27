@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "HTML E-posta Eki Önizlemesi" },
+  "extensionDescription": { "message": "HTML e-posta eklerini indirmeden satır içi önizleyin. Gönderene göre izin listesi ile." },
+  "actionTitle": { "message": "HTML E-posta Eki Önizlemesi" },
+  "bannerTitle": { "message": "Bu HTML eki gösterilsin mi?" },
+  "bannerSender": {
+    "message": "Gönderen: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Bir kez göster" },
+  "bannerAlways": { "message": "Bu gönderene her zaman güven" },
+  "bannerDismiss": { "message": "Kapat" },
+  "popupTitle": { "message": "HTML E-posta Eki Önizlemesi" },
+  "popupSendersHeading": { "message": "Güvenilir gönderenler" },
+  "popupSendersInactive": { "message": "Otomatik izin açık, bu yüzden gönderen listesi kullanılmıyor. Gönderenleri yönetmek için kapatın." },
+  "popupEmpty": { "message": "Henüz güvenilir gönderen yok. Bantta \"Bu gönderene her zaman güven\" seçtiğinizde eklenecek." },
+  "popupRemove": { "message": "Kaldır" },
+  "settingsAutoAllowLabel": { "message": "Tüm HTML eklerini otomatik göster" },
+  "settingsAutoAllowWarning": { "message": "Her HTML eki sorulmadan gösterilecek. Yine de opak kaynaklı korumalı uzantı sayfası içinde çalışırlar, ancak risk toleransınızla uyumlu olduğundan emin olun." },
+  "previewAttachmentBtn": { "message": "Eki önizle" },
+  "previewBtn": { "message": "Önizle" },
+  "viewerWindowLoading": { "message": "Ek yükleniyor…" },
+  "viewerWindowErrorTitle": { "message": "Önizleme yapılamıyor" },
+  "viewerWindowMissingUrl": { "message": "Ek URL'si sağlanmadı." },
+  "viewerWindowPrint": { "message": "Yazdır" }
+}

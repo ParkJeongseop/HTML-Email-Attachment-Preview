@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "پیش‌نمایش پیوست‌های HTML ایمیل" },
+  "extensionDescription": { "message": "پیش‌نمایش پیوست‌های HTML ایمیل به‌طور مستقیم — بدون دانلود. با فهرست مجاز بر اساس فرستنده." },
+  "actionTitle": { "message": "پیش‌نمایش پیوست‌های HTML ایمیل" },
+  "bannerTitle": { "message": "این پیوست HTML نمایش داده شود؟" },
+  "bannerSender": {
+    "message": "فرستنده: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "نمایش یک‌بار" },
+  "bannerAlways": { "message": "همیشه به این فرستنده اعتماد کن" },
+  "bannerDismiss": { "message": "بستن" },
+  "popupTitle": { "message": "پیش‌نمایش پیوست‌های HTML ایمیل" },
+  "popupSendersHeading": { "message": "فرستندگان مورد اعتماد" },
+  "popupSendersInactive": { "message": "اجازه خودکار روشن است، بنابراین فهرست فرستندگان استفاده نمی‌شود. آن را خاموش کنید تا فرستندگان را مدیریت کنید." },
+  "popupEmpty": { "message": "هنوز فرستنده مورد اعتمادی وجود ندارد. آن‌ها وقتی روی بنر «همیشه به این فرستنده اعتماد کن» را انتخاب کنید اضافه می‌شوند." },
+  "popupRemove": { "message": "حذف" },
+  "settingsAutoAllowLabel": { "message": "نمایش خودکار همه پیوست‌های HTML" },
+  "settingsAutoAllowWarning": { "message": "هر پیوست HTML بدون پرسش نمایش داده می‌شود. آن‌ها همچنان در یک صفحه افزونه sandbox با مبدأ مات اجرا می‌شوند، اما مطمئن شوید این با تحمل ریسک شما هم‌خوانی دارد." },
+  "previewAttachmentBtn": { "message": "پیش‌نمایش پیوست" },
+  "previewBtn": { "message": "پیش‌نمایش" },
+  "viewerWindowLoading": { "message": "در حال بارگذاری پیوست…" },
+  "viewerWindowErrorTitle": { "message": "نمی‌توان پیش‌نمایش داد" },
+  "viewerWindowMissingUrl": { "message": "آدرس URL پیوست ارائه نشده است." },
+  "viewerWindowPrint": { "message": "چاپ" }
+}

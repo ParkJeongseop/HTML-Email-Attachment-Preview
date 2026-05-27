@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Преглед HTML прилога е-поште" },
+  "extensionDescription": { "message": "Прегледајте HTML прилоге е-поште директно — без преузимања. Са листом дозвољених пошиљалаца." },
+  "actionTitle": { "message": "Преглед HTML прилога е-поште" },
+  "bannerTitle": { "message": "Приказати овај HTML прилог?" },
+  "bannerSender": {
+    "message": "Пошиљалац: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Прикажи једном" },
+  "bannerAlways": { "message": "Увек веруј овом пошиљаоцу" },
+  "bannerDismiss": { "message": "Одбаци" },
+  "popupTitle": { "message": "Преглед HTML прилога е-поште" },
+  "popupSendersHeading": { "message": "Поуздани пошиљаоци" },
+  "popupSendersInactive": { "message": "Аутоматска дозвола је укључена, тако да се листа пошиљалаца не користи. Искључите је за управљање пошиљаоцима." },
+  "popupEmpty": { "message": "Још нема поузданих пошиљалаца. Биће додати када на банеру изаберете \"Увек веруј овом пошиљаоцу\"." },
+  "popupRemove": { "message": "Уклони" },
+  "settingsAutoAllowLabel": { "message": "Аутоматски прикажи све HTML прилоге" },
+  "settingsAutoAllowWarning": { "message": "Сваки HTML прилог биће приказан без питања. И даље се извршавају унутар sandbox странице проширења са непрозирним пореклом, али уверите се да то одговара вашој толеранцији ризика." },
+  "previewAttachmentBtn": { "message": "Преглед прилога" },
+  "previewBtn": { "message": "Преглед" },
+  "viewerWindowLoading": { "message": "Учитавање прилога…" },
+  "viewerWindowErrorTitle": { "message": "Преглед није могућ" },
+  "viewerWindowMissingUrl": { "message": "URL прилога није наведен." },
+  "viewerWindowPrint": { "message": "Штампај" }
+}

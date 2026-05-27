@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "E-kirja HTML-manuste eelvaade" },
+  "extensionDescription": { "message": "Eelvaata e-kirja HTML-manuseid otse — allalaadimist pole vaja. Saatjapõhise lubatud loendiga." },
+  "actionTitle": { "message": "E-kirja HTML-manuste eelvaade" },
+  "bannerTitle": { "message": "Kas kuvada see HTML-manus?" },
+  "bannerSender": {
+    "message": "Saatja: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Kuva üks kord" },
+  "bannerAlways": { "message": "Usalda alati seda saatjat" },
+  "bannerDismiss": { "message": "Sulge" },
+  "popupTitle": { "message": "E-kirja HTML-manuste eelvaade" },
+  "popupSendersHeading": { "message": "Usaldatud saatjad" },
+  "popupSendersInactive": { "message": "Automaatne lubamine on sees, seega saatjate loendit ei kasutata. Lülita välja, et saatjaid hallata." },
+  "popupEmpty": { "message": "Usaldatud saatjaid pole veel. Need lisatakse, kui valid bänneril \"Usalda alati seda saatjat\"." },
+  "popupRemove": { "message": "Eemalda" },
+  "settingsAutoAllowLabel": { "message": "Kuva kõik HTML-manused automaatselt" },
+  "settingsAutoAllowWarning": { "message": "Iga HTML-manus kuvatakse küsimata. Need töötavad endiselt liivakasti laienduslehel läbipaistmatu päritoluga, kuid veendu, et see vastab sinu riskitaluvusele." },
+  "previewAttachmentBtn": { "message": "Eelvaata manust" },
+  "previewBtn": { "message": "Eelvaade" },
+  "viewerWindowLoading": { "message": "Manuse laadimine…" },
+  "viewerWindowErrorTitle": { "message": "Eelvaade pole võimalik" },
+  "viewerWindowMissingUrl": { "message": "Manuse URL-i pole esitatud." },
+  "viewerWindowPrint": { "message": "Prindi" }
+}

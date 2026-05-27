@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Vista previa de adjuntos HTML" },
+  "extensionDescription": { "message": "Previsualiza adjuntos HTML del correo sin descargarlos. Con lista blanca por remitente." },
+  "actionTitle": { "message": "Vista previa de adjuntos HTML" },
+  "bannerTitle": { "message": "¿Mostrar este adjunto HTML?" },
+  "bannerSender": {
+    "message": "Remitente: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Mostrar una vez" },
+  "bannerAlways": { "message": "Confiar siempre en este remitente" },
+  "bannerDismiss": { "message": "Descartar" },
+  "popupTitle": { "message": "Vista previa de adjuntos HTML" },
+  "popupSendersHeading": { "message": "Remitentes de confianza" },
+  "popupSendersInactive": { "message": "La autorización automática está activada, por lo que la lista de remitentes no se utiliza. Desactívala para gestionar los remitentes." },
+  "popupEmpty": { "message": "Aún no hay remitentes de confianza. Se añadirán cuando elijas \"Confiar siempre en este remitente\" en el banner." },
+  "popupRemove": { "message": "Eliminar" },
+  "settingsAutoAllowLabel": { "message": "Mostrar todos los adjuntos HTML automáticamente" },
+  "settingsAutoAllowWarning": { "message": "Todos los adjuntos HTML se mostrarán sin preguntar. Aún se ejecutan dentro de una página de extensión en sandbox con origen opaco, pero asegúrate de que esto coincide con tu tolerancia al riesgo." },
+  "previewAttachmentBtn": { "message": "Vista previa del adjunto" },
+  "previewBtn": { "message": "Vista previa" },
+  "viewerWindowLoading": { "message": "Cargando adjunto…" },
+  "viewerWindowErrorTitle": { "message": "No se puede mostrar" },
+  "viewerWindowMissingUrl": { "message": "No se proporcionó URL de adjunto." },
+  "viewerWindowPrint": { "message": "Imprimir" }
+}

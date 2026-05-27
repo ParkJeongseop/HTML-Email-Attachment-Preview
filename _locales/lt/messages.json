@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "El. pašto HTML priedų peržiūra" },
+  "extensionDescription": { "message": "Peržiūrėkite el. pašto HTML priedus tiesiogiai — be atsisiuntimo. Su leistinų siuntėjų sąrašu." },
+  "actionTitle": { "message": "El. pašto HTML priedų peržiūra" },
+  "bannerTitle": { "message": "Rodyti šį HTML priedą?" },
+  "bannerSender": {
+    "message": "Siuntėjas: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Rodyti vieną kartą" },
+  "bannerAlways": { "message": "Visada pasitikėti šiuo siuntėju" },
+  "bannerDismiss": { "message": "Atmesti" },
+  "popupTitle": { "message": "El. pašto HTML priedų peržiūra" },
+  "popupSendersHeading": { "message": "Patikimi siuntėjai" },
+  "popupSendersInactive": { "message": "Automatinis leidimas įjungtas, todėl siuntėjų sąrašas nenaudojamas. Išjunkite jį, kad galėtumėte tvarkyti siuntėjus." },
+  "popupEmpty": { "message": "Patikimų siuntėjų dar nėra. Jie bus pridėti, kai pasirinksite \"Visada pasitikėti šiuo siuntėju\" banneryje." },
+  "popupRemove": { "message": "Pašalinti" },
+  "settingsAutoAllowLabel": { "message": "Automatiškai rodyti visus HTML priedus" },
+  "settingsAutoAllowWarning": { "message": "Kiekvienas HTML priedas bus rodomas neklausiant. Jie vis tiek veikia smėlio dėžės plėtinio puslapyje su neskaidria kilme, bet įsitikinkite, kad tai atitinka jūsų rizikos toleranciją." },
+  "previewAttachmentBtn": { "message": "Peržiūrėti priedą" },
+  "previewBtn": { "message": "Peržiūra" },
+  "viewerWindowLoading": { "message": "Įkeliamas priedas…" },
+  "viewerWindowErrorTitle": { "message": "Negalima peržiūrėti" },
+  "viewerWindowMissingUrl": { "message": "Nepateiktas priedo URL." },
+  "viewerWindowPrint": { "message": "Spausdinti" }
+}

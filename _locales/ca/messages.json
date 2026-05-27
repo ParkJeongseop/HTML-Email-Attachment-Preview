@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Previsualització d'adjunts HTML del correu" },
+  "extensionDescription": { "message": "Previsualitza adjunts HTML del correu sense descarregar-los. Amb llista per remitent." },
+  "actionTitle": { "message": "Previsualització d'adjunts HTML del correu" },
+  "bannerTitle": { "message": "Vols mostrar aquest adjunt HTML?" },
+  "bannerSender": {
+    "message": "Remitent: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Mostra una vegada" },
+  "bannerAlways": { "message": "Confia sempre en aquest remitent" },
+  "bannerDismiss": { "message": "Descarta" },
+  "popupTitle": { "message": "Previsualització d'adjunts HTML del correu" },
+  "popupSendersHeading": { "message": "Remitents de confiança" },
+  "popupSendersInactive": { "message": "L'autorització automàtica està activada, així que la llista de remitents no s'utilitza. Desactiva-la per gestionar remitents." },
+  "popupEmpty": { "message": "Encara no hi ha remitents de confiança. S'afegiran quan triïs \"Confia sempre en aquest remitent\" al bàner." },
+  "popupRemove": { "message": "Elimina" },
+  "settingsAutoAllowLabel": { "message": "Mostra automàticament tots els adjunts HTML" },
+  "settingsAutoAllowWarning": { "message": "Cada adjunt HTML es mostrarà sense preguntar. Encara s'executen dins d'una pàgina d'extensió en una caixa de sorra amb origen opac, però assegura't que això coincideix amb la teva tolerància al risc." },
+  "previewAttachmentBtn": { "message": "Previsualitza l'adjunt" },
+  "previewBtn": { "message": "Previsualitza" },
+  "viewerWindowLoading": { "message": "Carregant adjunt…" },
+  "viewerWindowErrorTitle": { "message": "No es pot previsualitzar" },
+  "viewerWindowMissingUrl": { "message": "No s'ha proporcionat cap URL d'adjunt." },
+  "viewerWindowPrint": { "message": "Imprimeix" }
+}

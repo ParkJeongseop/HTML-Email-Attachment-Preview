@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Náhľad HTML príloh e-mailu" },
+  "extensionDescription": { "message": "Náhľad HTML príloh e-mailu priamo — bez sťahovania. So zoznamom povolených odosielateľov." },
+  "actionTitle": { "message": "Náhľad HTML príloh e-mailu" },
+  "bannerTitle": { "message": "Zobraziť túto HTML prílohu?" },
+  "bannerSender": {
+    "message": "Odosielateľ: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Zobraziť raz" },
+  "bannerAlways": { "message": "Vždy dôverovať tomuto odosielateľovi" },
+  "bannerDismiss": { "message": "Zavrieť" },
+  "popupTitle": { "message": "Náhľad HTML príloh e-mailu" },
+  "popupSendersHeading": { "message": "Dôveryhodní odosielatelia" },
+  "popupSendersInactive": { "message": "Automatické povolenie je zapnuté, takže zoznam odosielateľov sa nepoužíva. Vypnite ho na správu odosielateľov." },
+  "popupEmpty": { "message": "Zatiaľ žiadni dôveryhodní odosielatelia. Pridajú sa, keď na banneri zvolíte \"Vždy dôverovať tomuto odosielateľovi\"." },
+  "popupRemove": { "message": "Odstrániť" },
+  "settingsAutoAllowLabel": { "message": "Automaticky zobrazovať všetky HTML prílohy" },
+  "settingsAutoAllowWarning": { "message": "Každá HTML príloha sa zobrazí bez otázky. Stále bežia vo vnútri sandboxovej stránky rozšírenia s nepriehľadným pôvodom, ale uistite sa, že to zodpovedá vašej tolerancii rizika." },
+  "previewAttachmentBtn": { "message": "Náhľad prílohy" },
+  "previewBtn": { "message": "Náhľad" },
+  "viewerWindowLoading": { "message": "Načítava sa príloha…" },
+  "viewerWindowErrorTitle": { "message": "Náhľad nie je možný" },
+  "viewerWindowMissingUrl": { "message": "Nebola poskytnutá URL prílohy." },
+  "viewerWindowPrint": { "message": "Tlačiť" }
+}

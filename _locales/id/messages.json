@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Pratinjau Lampiran HTML Email" },
+  "extensionDescription": { "message": "Pratinjau lampiran HTML email secara langsung — tanpa perlu unduh. Dengan daftar izin per pengirim." },
+  "actionTitle": { "message": "Pratinjau Lampiran HTML Email" },
+  "bannerTitle": { "message": "Tampilkan lampiran HTML ini?" },
+  "bannerSender": {
+    "message": "Pengirim: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Tampilkan sekali" },
+  "bannerAlways": { "message": "Selalu percayai pengirim ini" },
+  "bannerDismiss": { "message": "Tutup" },
+  "popupTitle": { "message": "Pratinjau Lampiran HTML Email" },
+  "popupSendersHeading": { "message": "Pengirim terpercaya" },
+  "popupSendersInactive": { "message": "Izin otomatis aktif, sehingga daftar pengirim tidak digunakan. Nonaktifkan untuk mengelola pengirim." },
+  "popupEmpty": { "message": "Belum ada pengirim terpercaya. Akan ditambahkan saat Anda memilih \"Selalu percayai pengirim ini\" di banner." },
+  "popupRemove": { "message": "Hapus" },
+  "settingsAutoAllowLabel": { "message": "Tampilkan otomatis semua lampiran HTML" },
+  "settingsAutoAllowWarning": { "message": "Setiap lampiran HTML akan ditampilkan tanpa konfirmasi. Mereka tetap berjalan di halaman ekstensi sandbox dengan origin opak, namun pastikan ini sesuai dengan toleransi risiko Anda." },
+  "previewAttachmentBtn": { "message": "Pratinjau lampiran" },
+  "previewBtn": { "message": "Pratinjau" },
+  "viewerWindowLoading": { "message": "Memuat lampiran…" },
+  "viewerWindowErrorTitle": { "message": "Tidak dapat ditampilkan" },
+  "viewerWindowMissingUrl": { "message": "URL lampiran tidak disediakan." },
+  "viewerWindowPrint": { "message": "Cetak" }
+}

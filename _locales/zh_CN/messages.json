@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "HTML 邮件附件预览" },
+  "extensionDescription": { "message": "无需下载即可在邮件中预览 HTML 附件。支持按发件人白名单。" },
+  "actionTitle": { "message": "HTML 邮件附件预览" },
+  "bannerTitle": { "message": "渲染此 HTML 附件吗?" },
+  "bannerSender": {
+    "message": "发件人: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "仅渲染一次" },
+  "bannerAlways": { "message": "始终信任此发件人" },
+  "bannerDismiss": { "message": "关闭" },
+  "popupTitle": { "message": "HTML 邮件附件预览" },
+  "popupSendersHeading": { "message": "信任的发件人" },
+  "popupSendersInactive": { "message": "自动允许已开启,因此不使用发件人列表。关闭后可管理发件人。" },
+  "popupEmpty": { "message": "尚无信任的发件人。当您在横幅上选择「始终信任此发件人」时将自动添加。" },
+  "popupRemove": { "message": "移除" },
+  "settingsAutoAllowLabel": { "message": "自动渲染所有 HTML 附件" },
+  "settingsAutoAllowWarning": { "message": "所有 HTML 附件将不询问直接渲染。它们仍在沙箱扩展页面中以不透明源运行,但请确认这符合您的风险承受范围。" },
+  "previewAttachmentBtn": { "message": "预览附件" },
+  "previewBtn": { "message": "预览" },
+  "viewerWindowLoading": { "message": "正在加载附件…" },
+  "viewerWindowErrorTitle": { "message": "无法预览" },
+  "viewerWindowMissingUrl": { "message": "未提供附件 URL。" },
+  "viewerWindowPrint": { "message": "打印" }
+}

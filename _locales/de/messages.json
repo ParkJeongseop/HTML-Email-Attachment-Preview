@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "HTML-E-Mail-Anhangsvorschau" },
+  "extensionDescription": { "message": "Vorschau von HTML-E-Mail-Anhängen direkt im Postfach — kein Download nötig. Mit absender­basierter Freigabeliste." },
+  "actionTitle": { "message": "HTML-E-Mail-Anhangsvorschau" },
+  "bannerTitle": { "message": "Diesen HTML-Anhang anzeigen?" },
+  "bannerSender": {
+    "message": "Absender: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Einmal anzeigen" },
+  "bannerAlways": { "message": "Diesem Absender immer vertrauen" },
+  "bannerDismiss": { "message": "Schließen" },
+  "popupTitle": { "message": "HTML-E-Mail-Anhangsvorschau" },
+  "popupSendersHeading": { "message": "Vertrauenswürdige Absender" },
+  "popupSendersInactive": { "message": "Automatische Freigabe ist aktiv, daher wird die Absenderliste nicht verwendet. Schalten Sie sie aus, um Absender zu verwalten." },
+  "popupEmpty": { "message": "Noch keine vertrauenswürdigen Absender. Sie werden hinzugefügt, sobald Sie auf dem Banner \"Diesem Absender immer vertrauen\" wählen." },
+  "popupRemove": { "message": "Entfernen" },
+  "settingsAutoAllowLabel": { "message": "Alle HTML-Anhänge automatisch anzeigen" },
+  "settingsAutoAllowWarning": { "message": "Jeder HTML-Anhang wird ohne Nachfrage angezeigt. Sie laufen weiterhin in einer Sandbox-Erweiterungsseite mit opaker Origin, prüfen Sie aber, ob dies Ihrer Risikobereitschaft entspricht." },
+  "previewAttachmentBtn": { "message": "Anhang anzeigen" },
+  "previewBtn": { "message": "Vorschau" },
+  "viewerWindowLoading": { "message": "Anhang wird geladen…" },
+  "viewerWindowErrorTitle": { "message": "Vorschau nicht möglich" },
+  "viewerWindowMissingUrl": { "message": "Keine Anhang-URL angegeben." },
+  "viewerWindowPrint": { "message": "Drucken" }
+}

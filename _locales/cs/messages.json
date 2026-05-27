@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Náhled HTML příloh e-mailu" },
+  "extensionDescription": { "message": "Náhled HTML příloh e-mailu přímo v poštovním klientovi — bez stahování. Se seznamem povolených odesílatelů." },
+  "actionTitle": { "message": "Náhled HTML příloh e-mailu" },
+  "bannerTitle": { "message": "Zobrazit tuto HTML přílohu?" },
+  "bannerSender": {
+    "message": "Odesílatel: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Zobrazit jednou" },
+  "bannerAlways": { "message": "Vždy důvěřovat tomuto odesílateli" },
+  "bannerDismiss": { "message": "Zavřít" },
+  "popupTitle": { "message": "Náhled HTML příloh e-mailu" },
+  "popupSendersHeading": { "message": "Důvěryhodní odesílatelé" },
+  "popupSendersInactive": { "message": "Automatické povolení je zapnuté, takže se seznam odesílatelů nepoužívá. Vypněte ho pro správu odesílatelů." },
+  "popupEmpty": { "message": "Zatím žádní důvěryhodní odesílatelé. Budou přidáni, když na banneru zvolíte \"Vždy důvěřovat tomuto odesílateli\"." },
+  "popupRemove": { "message": "Odebrat" },
+  "settingsAutoAllowLabel": { "message": "Automaticky zobrazovat všechny HTML přílohy" },
+  "settingsAutoAllowWarning": { "message": "Každá HTML příloha se zobrazí bez dotazu. Stále běží uvnitř sandboxové stránky rozšíření s neprůhledným původem, ale ujistěte se, že to odpovídá vaší toleranci rizika." },
+  "previewAttachmentBtn": { "message": "Náhled přílohy" },
+  "previewBtn": { "message": "Náhled" },
+  "viewerWindowLoading": { "message": "Načítání přílohy…" },
+  "viewerWindowErrorTitle": { "message": "Nelze zobrazit náhled" },
+  "viewerWindowMissingUrl": { "message": "Nebyla poskytnuta URL přílohy." },
+  "viewerWindowPrint": { "message": "Tisk" }
+}

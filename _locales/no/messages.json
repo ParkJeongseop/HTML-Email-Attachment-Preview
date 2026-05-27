@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Forhåndsvisning av HTML-e-postvedlegg" },
+  "extensionDescription": { "message": "Forhåndsvis HTML-vedlegg i e-post direkte — ingen nedlasting. Med tillatelsesliste per avsender." },
+  "actionTitle": { "message": "Forhåndsvisning av HTML-e-postvedlegg" },
+  "bannerTitle": { "message": "Vis dette HTML-vedlegget?" },
+  "bannerSender": {
+    "message": "Avsender: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Vis én gang" },
+  "bannerAlways": { "message": "Stol alltid på denne avsenderen" },
+  "bannerDismiss": { "message": "Avvis" },
+  "popupTitle": { "message": "Forhåndsvisning av HTML-e-postvedlegg" },
+  "popupSendersHeading": { "message": "Klarerte avsendere" },
+  "popupSendersInactive": { "message": "Automatisk tillatelse er på, så avsenderlisten brukes ikke. Slå av for å administrere avsendere." },
+  "popupEmpty": { "message": "Ingen klarerte avsendere ennå. De legges til når du velger \"Stol alltid på denne avsenderen\" på banneret." },
+  "popupRemove": { "message": "Fjern" },
+  "settingsAutoAllowLabel": { "message": "Vis automatisk alle HTML-vedlegg" },
+  "settingsAutoAllowWarning": { "message": "Hvert HTML-vedlegg vises uten å spørre. De kjøres fortsatt inne i en sandbox-utvidelsesside med ugjennomsiktig opphav, men forsikre deg om at dette samsvarer med din risikotoleranse." },
+  "previewAttachmentBtn": { "message": "Vis vedlegg" },
+  "previewBtn": { "message": "Vis" },
+  "viewerWindowLoading": { "message": "Laster inn vedlegg…" },
+  "viewerWindowErrorTitle": { "message": "Kan ikke vise" },
+  "viewerWindowMissingUrl": { "message": "Ingen vedleggs-URL oppgitt." },
+  "viewerWindowPrint": { "message": "Skriv ut" }
+}

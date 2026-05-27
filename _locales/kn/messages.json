@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "ಇಮೇಲ್ HTML ಲಗತ್ತು ಮುನ್ನೋಟ" },
+  "extensionDescription": { "message": "ಇಮೇಲ್‌ನ HTML ಲಗತ್ತುಗಳನ್ನು ನೇರವಾಗಿ ಮುನ್ನೋಟ ನೋಡಿ — ಡೌನ್‌ಲೋಡ್ ಅಗತ್ಯವಿಲ್ಲ. ಪ್ರೇಷಕರ ಆಧಾರಿತ ಅನುಮತಿ ಪಟ್ಟಿಯೊಂದಿಗೆ." },
+  "actionTitle": { "message": "ಇಮೇಲ್ HTML ಲಗತ್ತು ಮುನ್ನೋಟ" },
+  "bannerTitle": { "message": "ಈ HTML ಲಗತ್ತನ್ನು ತೋರಿಸಬೇಕೆ?" },
+  "bannerSender": {
+    "message": "ಪ್ರೇಷಕ: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "ಒಮ್ಮೆ ತೋರಿಸು" },
+  "bannerAlways": { "message": "ಈ ಪ್ರೇಷಕರನ್ನು ಯಾವಾಗಲೂ ನಂಬು" },
+  "bannerDismiss": { "message": "ಮುಚ್ಚು" },
+  "popupTitle": { "message": "ಇಮೇಲ್ HTML ಲಗತ್ತು ಮುನ್ನೋಟ" },
+  "popupSendersHeading": { "message": "ವಿಶ್ವಾಸಾರ್ಹ ಪ್ರೇಷಕರು" },
+  "popupSendersInactive": { "message": "ಸ್ವಯಂ-ಅನುಮತಿ ಆನ್ ಆಗಿದೆ, ಆದ್ದರಿಂದ ಪ್ರೇಷಕರ ಪಟ್ಟಿ ಬಳಸಲಾಗುತ್ತಿಲ್ಲ. ಪ್ರೇಷಕರನ್ನು ನಿರ್ವಹಿಸಲು ಆಫ್ ಮಾಡಿ." },
+  "popupEmpty": { "message": "ಇನ್ನೂ ವಿಶ್ವಾಸಾರ್ಹ ಪ್ರೇಷಕರಿಲ್ಲ. ಬ್ಯಾನರ್‌ನಲ್ಲಿ \"ಈ ಪ್ರೇಷಕರನ್ನು ಯಾವಾಗಲೂ ನಂಬು\" ಆಯ್ಕೆ ಮಾಡಿದಾಗ ಸೇರಿಸಲಾಗುತ್ತದೆ." },
+  "popupRemove": { "message": "ತೆಗೆ" },
+  "settingsAutoAllowLabel": { "message": "ಎಲ್ಲಾ HTML ಲಗತ್ತುಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತೋರಿಸು" },
+  "settingsAutoAllowWarning": { "message": "ಪ್ರತಿ HTML ಲಗತ್ತು ಕೇಳದೆ ತೋರಿಸಲ್ಪಡುತ್ತದೆ. ಅವು ಇನ್ನೂ ಅಪಾರದರ್ಶಕ ಮೂಲದೊಂದಿಗೆ sandbox ವಿಸ್ತರಣೆ ಪುಟದಲ್ಲಿ ರನ್ ಆಗುತ್ತವೆ, ಆದರೆ ಇದು ನಿಮ್ಮ ಅಪಾಯ ಸಹಿಷ್ಣುತೆಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ." },
+  "previewAttachmentBtn": { "message": "ಲಗತ್ತಿನ ಮುನ್ನೋಟ" },
+  "previewBtn": { "message": "ಮುನ್ನೋಟ" },
+  "viewerWindowLoading": { "message": "ಲಗತ್ತು ಲೋಡ್ ಆಗುತ್ತಿದೆ…" },
+  "viewerWindowErrorTitle": { "message": "ಮುನ್ನೋಟ ಸಾಧ್ಯವಿಲ್ಲ" },
+  "viewerWindowMissingUrl": { "message": "ಲಗತ್ತಿನ URL ಒದಗಿಸಲಾಗಿಲ್ಲ." },
+  "viewerWindowPrint": { "message": "ಮುದ್ರಿಸು" }
+}

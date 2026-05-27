@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Predogled HTML e-poštnih prilog" },
+  "extensionDescription": { "message": "Predoglejte si HTML priloge e-pošte neposredno — brez prenosa. S seznamom dovoljenih pošiljateljev." },
+  "actionTitle": { "message": "Predogled HTML e-poštnih prilog" },
+  "bannerTitle": { "message": "Prikaži to HTML prilogo?" },
+  "bannerSender": {
+    "message": "Pošiljatelj: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Prikaži enkrat" },
+  "bannerAlways": { "message": "Vedno zaupaj temu pošiljatelju" },
+  "bannerDismiss": { "message": "Zavrni" },
+  "popupTitle": { "message": "Predogled HTML e-poštnih prilog" },
+  "popupSendersHeading": { "message": "Zaupanja vredni pošiljatelji" },
+  "popupSendersInactive": { "message": "Samodejno dovoljenje je vklopljeno, zato se seznam pošiljateljev ne uporablja. Izklopite ga za upravljanje pošiljateljev." },
+  "popupEmpty": { "message": "Še ni zaupanja vrednih pošiljateljev. Dodani bodo, ko v pasici izberete \"Vedno zaupaj temu pošiljatelju\"." },
+  "popupRemove": { "message": "Odstrani" },
+  "settingsAutoAllowLabel": { "message": "Samodejno prikaži vse HTML priloge" },
+  "settingsAutoAllowWarning": { "message": "Vsaka HTML priloga bo prikazana brez vprašanja. Še vedno se izvajajo znotraj strani razširitve v peskovniku z neprosojnim izvorom, vendar se prepričajte, da to ustreza vaši toleranci tveganja." },
+  "previewAttachmentBtn": { "message": "Predogled priloge" },
+  "previewBtn": { "message": "Predogled" },
+  "viewerWindowLoading": { "message": "Nalaganje priloge…" },
+  "viewerWindowErrorTitle": { "message": "Predogled ni mogoč" },
+  "viewerWindowMissingUrl": { "message": "URL priloge ni bil zagotovljen." },
+  "viewerWindowPrint": { "message": "Natisni" }
+}

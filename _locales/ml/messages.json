@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "ഇമെയിൽ HTML അറ്റാച്ച്മെന്റ് പ്രിവ്യൂ" },
+  "extensionDescription": { "message": "ഇമെയിലിന്റെ HTML അറ്റാച്ച്മെന്റുകൾ നേരിട്ട് പ്രിവ്യൂ ചെയ്യുക — ഡൗൺലോഡ് ആവശ്യമില്ല. അയച്ചയാളെ അടിസ്ഥാനമാക്കിയുള്ള അനുവദനീയ പട്ടികയോടെ." },
+  "actionTitle": { "message": "ഇമെയിൽ HTML അറ്റാച്ച്മെന്റ് പ്രിവ്യൂ" },
+  "bannerTitle": { "message": "ഈ HTML അറ്റാച്ച്മെന്റ് കാണിക്കണോ?" },
+  "bannerSender": {
+    "message": "അയച്ചയാൾ: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "ഒരുവട്ടം കാണിക്കുക" },
+  "bannerAlways": { "message": "ഈ അയച്ചയാളെ എപ്പോഴും വിശ്വസിക്കുക" },
+  "bannerDismiss": { "message": "അടയ്ക്കുക" },
+  "popupTitle": { "message": "ഇമെയിൽ HTML അറ്റാച്ച്മെന്റ് പ്രിവ്യൂ" },
+  "popupSendersHeading": { "message": "വിശ്വസ്ത അയച്ചയാളുകൾ" },
+  "popupSendersInactive": { "message": "ഓട്ടോ-അനുവദിക്കൽ ഓൺ ആണ്, അതിനാൽ അയച്ചയാളുടെ പട്ടിക ഉപയോഗിക്കുന്നില്ല. അയച്ചയാളുകളെ കൈകാര്യം ചെയ്യാൻ ഓഫ് ചെയ്യുക." },
+  "popupEmpty": { "message": "ഇതുവരെ വിശ്വസ്ത അയച്ചയാളുകൾ ഇല്ല. ബാനറിൽ \"ഈ അയച്ചയാളെ എപ്പോഴും വിശ്വസിക്കുക\" തിരഞ്ഞെടുക്കുമ്പോൾ അവർ ചേർക്കപ്പെടും." },
+  "popupRemove": { "message": "നീക്കം ചെയ്യുക" },
+  "settingsAutoAllowLabel": { "message": "എല്ലാ HTML അറ്റാച്ച്മെന്റുകളും സ്വയമേവ കാണിക്കുക" },
+  "settingsAutoAllowWarning": { "message": "ഓരോ HTML അറ്റാച്ച്മെന്റും ചോദിക്കാതെ കാണിക്കും. അവ ഇപ്പോഴും അദൃശ്യ ഉറവിടമുള്ള sandbox എക്സ്റ്റൻഷൻ പേജിനുള്ളിൽ പ്രവർത്തിക്കുന്നു, പക്ഷേ ഇത് നിങ്ങളുടെ റിസ്ക് സഹിഷ്ണുതയുമായി പൊരുത്തപ്പെടുന്നുവെന്ന് ഉറപ്പാക്കുക." },
+  "previewAttachmentBtn": { "message": "അറ്റാച്ച്മെന്റ് പ്രിവ്യൂ" },
+  "previewBtn": { "message": "പ്രിവ്യൂ" },
+  "viewerWindowLoading": { "message": "അറ്റാച്ച്മെന്റ് ലോഡുചെയ്യുന്നു…" },
+  "viewerWindowErrorTitle": { "message": "പ്രിവ്യൂ ചെയ്യാൻ കഴിയില്ല" },
+  "viewerWindowMissingUrl": { "message": "അറ്റാച്ച്മെന്റ് URL നൽകിയിട്ടില്ല." },
+  "viewerWindowPrint": { "message": "പ്രിന്റ്" }
+}

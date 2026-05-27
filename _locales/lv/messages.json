@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "E-pasta HTML pielikumu priekšskatījums" },
+  "extensionDescription": { "message": "Skatiet e-pasta HTML pielikumus tieši — bez lejupielādes. Ar nosūtītāju atļauto sarakstu." },
+  "actionTitle": { "message": "E-pasta HTML pielikumu priekšskatījums" },
+  "bannerTitle": { "message": "Vai rādīt šo HTML pielikumu?" },
+  "bannerSender": {
+    "message": "Sūtītājs: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Rādīt vienreiz" },
+  "bannerAlways": { "message": "Vienmēr uzticēties šim sūtītājam" },
+  "bannerDismiss": { "message": "Aizvērt" },
+  "popupTitle": { "message": "E-pasta HTML pielikumu priekšskatījums" },
+  "popupSendersHeading": { "message": "Uzticamie sūtītāji" },
+  "popupSendersInactive": { "message": "Automātiskā atļauja ir ieslēgta, tāpēc sūtītāju saraksts netiek izmantots. Izslēdziet to, lai pārvaldītu sūtītājus." },
+  "popupEmpty": { "message": "Vēl nav uzticamu sūtītāju. Tie tiks pievienoti, kad banerī izvēlēsieties \"Vienmēr uzticēties šim sūtītājam\"." },
+  "popupRemove": { "message": "Noņemt" },
+  "settingsAutoAllowLabel": { "message": "Automātiski rādīt visus HTML pielikumus" },
+  "settingsAutoAllowWarning": { "message": "Katrs HTML pielikums tiks rādīts bez jautāšanas. Tie joprojām darbojas smilšu kastes paplašinājuma lapā ar necaurspīdīgu izcelsmi, bet pārliecinieties, vai tas atbilst jūsu riska tolerancei." },
+  "previewAttachmentBtn": { "message": "Skatīt pielikumu" },
+  "previewBtn": { "message": "Skatīt" },
+  "viewerWindowLoading": { "message": "Pielikuma ielāde…" },
+  "viewerWindowErrorTitle": { "message": "Nevar parādīt" },
+  "viewerWindowMissingUrl": { "message": "Pielikuma URL nav norādīts." },
+  "viewerWindowPrint": { "message": "Drukāt" }
+}

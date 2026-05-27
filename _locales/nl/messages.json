@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "HTML-bijlagepreview voor email" },
+  "extensionDescription": { "message": "Bekijk HTML-bijlagen van email direct — geen download nodig. Met afzenderlijst." },
+  "actionTitle": { "message": "HTML-bijlagepreview voor email" },
+  "bannerTitle": { "message": "Deze HTML-bijlage weergeven?" },
+  "bannerSender": {
+    "message": "Afzender: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Eenmalig weergeven" },
+  "bannerAlways": { "message": "Deze afzender altijd vertrouwen" },
+  "bannerDismiss": { "message": "Sluiten" },
+  "popupTitle": { "message": "HTML-bijlagepreview voor email" },
+  "popupSendersHeading": { "message": "Vertrouwde afzenders" },
+  "popupSendersInactive": { "message": "Automatisch toestaan staat aan, dus de afzenderlijst wordt niet gebruikt. Zet uit om afzenders te beheren." },
+  "popupEmpty": { "message": "Nog geen vertrouwde afzenders. Ze worden toegevoegd wanneer u \"Deze afzender altijd vertrouwen\" kiest in de banner." },
+  "popupRemove": { "message": "Verwijderen" },
+  "settingsAutoAllowLabel": { "message": "Alle HTML-bijlagen automatisch weergeven" },
+  "settingsAutoAllowWarning": { "message": "Elke HTML-bijlage wordt zonder vragen weergegeven. Ze draaien nog steeds binnen een sandbox-extensiepagina met opake origin, maar controleer of dit overeenkomt met uw risicotolerantie." },
+  "previewAttachmentBtn": { "message": "Bijlage bekijken" },
+  "previewBtn": { "message": "Voorbeeld" },
+  "viewerWindowLoading": { "message": "Bijlage laden…" },
+  "viewerWindowErrorTitle": { "message": "Voorbeeld niet mogelijk" },
+  "viewerWindowMissingUrl": { "message": "Geen bijlage-URL opgegeven." },
+  "viewerWindowPrint": { "message": "Afdrukken" }
+}

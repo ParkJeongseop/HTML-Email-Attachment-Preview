@@ -1,0 +1,34 @@
+{
+  "extensionName": {
+    "message": "HTML Email Attachment Preview"
+  },
+  "extensionDescription": {
+    "message": "Preview HTML email attachments inline — no download required. With a per-sender allowlist."
+  },
+  "actionTitle": {
+    "message": "HTML Email Attachment Preview"
+  },
+  "bannerTitle": {
+    "message": "Render this HTML attachment?"
+  },
+  "bannerSender": {
+    "message": "Sender: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Render once" },
+  "bannerAlways": { "message": "Always trust this sender" },
+  "bannerDismiss": { "message": "Dismiss" },
+  "popupTitle": { "message": "HTML Email Attachment Preview" },
+  "popupSendersHeading": { "message": "Trusted senders" },
+  "popupSendersInactive": { "message": "Auto-allow is on, so the sender list isn't used. Turn it off to manage trusted senders." },
+  "popupEmpty": { "message": "No trusted senders yet. They will be added when you choose \"Always trust this sender\" on the banner." },
+  "popupRemove": { "message": "Remove" },
+  "settingsAutoAllowLabel": { "message": "Auto-render all HTML attachments" },
+  "settingsAutoAllowWarning": { "message": "Every HTML attachment will render without asking. They still run inside a sandboxed extension page with an opaque origin, but make sure that matches your risk tolerance." },
+  "previewAttachmentBtn": { "message": "Preview attachment" },
+  "previewBtn": { "message": "Preview" },
+  "viewerWindowLoading": { "message": "Loading attachment…" },
+  "viewerWindowErrorTitle": { "message": "Cannot preview" },
+  "viewerWindowMissingUrl": { "message": "No attachment URL was provided." },
+  "viewerWindowPrint": { "message": "Print" }
+}

@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "תצוגה מקדימה של קבצי HTML בדוא\"ל" },
+  "extensionDescription": { "message": "הצגת קבצי HTML מצורפים בדוא\"ל ישירות — ללא הורדה. עם רשימת היתר לפי שולח." },
+  "actionTitle": { "message": "תצוגה מקדימה של קבצי HTML בדוא\"ל" },
+  "bannerTitle": { "message": "להציג את קובץ ה-HTML המצורף הזה?" },
+  "bannerSender": {
+    "message": "שולח: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "הצג פעם אחת" },
+  "bannerAlways": { "message": "תמיד לסמוך על שולח זה" },
+  "bannerDismiss": { "message": "סגירה" },
+  "popupTitle": { "message": "תצוגה מקדימה של קבצי HTML בדוא\"ל" },
+  "popupSendersHeading": { "message": "שולחים מהימנים" },
+  "popupSendersInactive": { "message": "אישור אוטומטי דלוק, לכן רשימת השולחים לא בשימוש. כבה כדי לנהל שולחים." },
+  "popupEmpty": { "message": "אין עדיין שולחים מהימנים. הם יתווספו כאשר תבחר \"תמיד לסמוך על שולח זה\" בכרזה." },
+  "popupRemove": { "message": "הסר" },
+  "settingsAutoAllowLabel": { "message": "הצג אוטומטית את כל קבצי ה-HTML המצורפים" },
+  "settingsAutoAllowWarning": { "message": "כל קובץ HTML מצורף יוצג ללא שאלה. הם עדיין רצים בתוך דף הרחבה ארגז חול עם מקור אטום, אך ודא שזה תואם לרמת הסיכון שאתה מוכן לקבל." },
+  "previewAttachmentBtn": { "message": "תצוגה מקדימה של הקובץ המצורף" },
+  "previewBtn": { "message": "תצוגה מקדימה" },
+  "viewerWindowLoading": { "message": "טוען קובץ מצורף…" },
+  "viewerWindowErrorTitle": { "message": "לא ניתן להציג" },
+  "viewerWindowMissingUrl": { "message": "לא סופקה כתובת URL של קובץ מצורף." },
+  "viewerWindowPrint": { "message": "הדפסה" }
+}

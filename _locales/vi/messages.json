@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Xem trước tệp đính kèm HTML email" },
+  "extensionDescription": { "message": "Xem trước tệp đính kèm HTML của email trực tiếp — không cần tải xuống. Có danh sách cho phép theo người gửi." },
+  "actionTitle": { "message": "Xem trước tệp đính kèm HTML email" },
+  "bannerTitle": { "message": "Hiển thị tệp đính kèm HTML này?" },
+  "bannerSender": {
+    "message": "Người gửi: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Hiển thị một lần" },
+  "bannerAlways": { "message": "Luôn tin cậy người gửi này" },
+  "bannerDismiss": { "message": "Bỏ qua" },
+  "popupTitle": { "message": "Xem trước tệp đính kèm HTML email" },
+  "popupSendersHeading": { "message": "Người gửi tin cậy" },
+  "popupSendersInactive": { "message": "Cho phép tự động đang bật, nên danh sách người gửi không được sử dụng. Tắt để quản lý người gửi." },
+  "popupEmpty": { "message": "Chưa có người gửi tin cậy. Họ sẽ được thêm khi bạn chọn \"Luôn tin cậy người gửi này\" trên banner." },
+  "popupRemove": { "message": "Xóa" },
+  "settingsAutoAllowLabel": { "message": "Tự động hiển thị tất cả tệp đính kèm HTML" },
+  "settingsAutoAllowWarning": { "message": "Mọi tệp đính kèm HTML sẽ hiển thị mà không hỏi. Chúng vẫn chạy trong trang tiện ích sandbox với nguồn không trong suốt, nhưng hãy đảm bảo điều này phù hợp với mức rủi ro bạn chấp nhận." },
+  "previewAttachmentBtn": { "message": "Xem trước tệp đính kèm" },
+  "previewBtn": { "message": "Xem trước" },
+  "viewerWindowLoading": { "message": "Đang tải tệp đính kèm…" },
+  "viewerWindowErrorTitle": { "message": "Không thể xem trước" },
+  "viewerWindowMissingUrl": { "message": "Không có URL tệp đính kèm được cung cấp." },
+  "viewerWindowPrint": { "message": "In" }
+}

@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Преглед на HTML прикачени файлове в имейл" },
+  "extensionDescription": { "message": "Преглеждайте HTML прикачени файлове в имейл директно — без изтегляне. С списък с разрешени податели." },
+  "actionTitle": { "message": "Преглед на HTML прикачени файлове в имейл" },
+  "bannerTitle": { "message": "Да се покаже ли този HTML прикачен файл?" },
+  "bannerSender": {
+    "message": "Подател: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Покажи веднъж" },
+  "bannerAlways": { "message": "Винаги се доверявай на този подател" },
+  "bannerDismiss": { "message": "Затвори" },
+  "popupTitle": { "message": "Преглед на HTML прикачени файлове в имейл" },
+  "popupSendersHeading": { "message": "Доверени податели" },
+  "popupSendersInactive": { "message": "Автоматичното разрешение е включено, затова списъкът с податели не се използва. Изключете го, за да управлявате податели." },
+  "popupEmpty": { "message": "Все още няма доверени податели. Ще бъдат добавени, когато изберете \"Винаги се доверявай на този подател\" в банера." },
+  "popupRemove": { "message": "Премахни" },
+  "settingsAutoAllowLabel": { "message": "Автоматично показвай всички HTML прикачени файлове" },
+  "settingsAutoAllowWarning": { "message": "Всеки HTML прикачен файл ще се показва без запитване. Те все още се изпълняват в страница на разширение в пясъчник с непрозрачен произход, но се уверете, че това отговаря на нивото ви на риск." },
+  "previewAttachmentBtn": { "message": "Преглед на прикачен файл" },
+  "previewBtn": { "message": "Преглед" },
+  "viewerWindowLoading": { "message": "Зареждане на прикачен файл…" },
+  "viewerWindowErrorTitle": { "message": "Невъзможен преглед" },
+  "viewerWindowMissingUrl": { "message": "Не е предоставен URL на прикачен файл." },
+  "viewerWindowPrint": { "message": "Печат" }
+}

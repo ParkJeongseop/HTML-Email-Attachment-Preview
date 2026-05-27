@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Просмотр HTML-вложений электронной почты" },
+  "extensionDescription": { "message": "Просматривайте HTML-вложения писем прямо в почте — без скачивания. Со списком доверенных отправителей." },
+  "actionTitle": { "message": "Просмотр HTML-вложений электронной почты" },
+  "bannerTitle": { "message": "Отобразить это HTML-вложение?" },
+  "bannerSender": {
+    "message": "Отправитель: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Показать один раз" },
+  "bannerAlways": { "message": "Всегда доверять этому отправителю" },
+  "bannerDismiss": { "message": "Закрыть" },
+  "popupTitle": { "message": "Просмотр HTML-вложений электронной почты" },
+  "popupSendersHeading": { "message": "Доверенные отправители" },
+  "popupSendersInactive": { "message": "Авторазрешение включено, поэтому список отправителей не используется. Выключите его, чтобы управлять отправителями." },
+  "popupEmpty": { "message": "Доверенных отправителей пока нет. Они будут добавлены, когда вы выберете \"Всегда доверять этому отправителю\" в баннере." },
+  "popupRemove": { "message": "Удалить" },
+  "settingsAutoAllowLabel": { "message": "Автоматически показывать все HTML-вложения" },
+  "settingsAutoAllowWarning": { "message": "Каждое HTML-вложение будет отображаться без запроса. Они по-прежнему выполняются в песочнице страницы расширения с непрозрачным источником, но убедитесь, что это соответствует вашему уровню допустимого риска." },
+  "previewAttachmentBtn": { "message": "Просмотр вложения" },
+  "previewBtn": { "message": "Просмотр" },
+  "viewerWindowLoading": { "message": "Загрузка вложения…" },
+  "viewerWindowErrorTitle": { "message": "Невозможно показать" },
+  "viewerWindowMissingUrl": { "message": "URL вложения не указан." },
+  "viewerWindowPrint": { "message": "Печать" }
+}

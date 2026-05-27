@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Hakiki ya Viambatisho vya HTML vya Barua Pepe" },
+  "extensionDescription": { "message": "Hakiki viambatisho vya HTML vya barua pepe moja kwa moja — bila kupakua. Pamoja na orodha ya wanaoruhusiwa kwa mtumaji." },
+  "actionTitle": { "message": "Hakiki ya Viambatisho vya HTML vya Barua Pepe" },
+  "bannerTitle": { "message": "Onyesha kiambatisho hiki cha HTML?" },
+  "bannerSender": {
+    "message": "Mtumaji: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Onyesha mara moja" },
+  "bannerAlways": { "message": "Daima mwamini mtumaji huyu" },
+  "bannerDismiss": { "message": "Funga" },
+  "popupTitle": { "message": "Hakiki ya Viambatisho vya HTML vya Barua Pepe" },
+  "popupSendersHeading": { "message": "Watumaji wanaoaminika" },
+  "popupSendersInactive": { "message": "Ruhusa ya kiotomatiki imewashwa, kwa hivyo orodha ya watumaji haitumiki. Izime ili kusimamia watumaji." },
+  "popupEmpty": { "message": "Hakuna watumaji wanaoaminika bado. Wataongezwa unapochagua \"Daima mwamini mtumaji huyu\" kwenye bango." },
+  "popupRemove": { "message": "Ondoa" },
+  "settingsAutoAllowLabel": { "message": "Onyesha viambatisho vyote vya HTML kiotomatiki" },
+  "settingsAutoAllowWarning": { "message": "Kila kiambatisho cha HTML kitaonyeshwa bila kuuliza. Bado vinafanya kazi ndani ya ukurasa wa upanuzi wa sandbox wenye chanzo kisicho wazi, lakini hakikisha hii inalingana na kiwango cha hatari unachokubali." },
+  "previewAttachmentBtn": { "message": "Hakiki kiambatisho" },
+  "previewBtn": { "message": "Hakiki" },
+  "viewerWindowLoading": { "message": "Inapakia kiambatisho…" },
+  "viewerWindowErrorTitle": { "message": "Hakiki haiwezekani" },
+  "viewerWindowMissingUrl": { "message": "Hakuna URL ya kiambatisho iliyotolewa." },
+  "viewerWindowPrint": { "message": "Chapisha" }
+}

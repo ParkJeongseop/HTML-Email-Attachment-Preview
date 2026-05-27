@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Förhandsgranskning av HTML-e-postbilagor" },
+  "extensionDescription": { "message": "Förhandsgranska HTML-bilagor i e-post direkt — ingen nedladdning. Med tillåtelselista per avsändare." },
+  "actionTitle": { "message": "Förhandsgranskning av HTML-e-postbilagor" },
+  "bannerTitle": { "message": "Visa denna HTML-bilaga?" },
+  "bannerSender": {
+    "message": "Avsändare: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Visa en gång" },
+  "bannerAlways": { "message": "Lita alltid på denna avsändare" },
+  "bannerDismiss": { "message": "Avvisa" },
+  "popupTitle": { "message": "Förhandsgranskning av HTML-e-postbilagor" },
+  "popupSendersHeading": { "message": "Betrodda avsändare" },
+  "popupSendersInactive": { "message": "Automatiskt tillstånd är på, så avsändarlistan används inte. Stäng av för att hantera avsändare." },
+  "popupEmpty": { "message": "Inga betrodda avsändare ännu. De läggs till när du väljer \"Lita alltid på denna avsändare\" på bannern." },
+  "popupRemove": { "message": "Ta bort" },
+  "settingsAutoAllowLabel": { "message": "Visa automatiskt alla HTML-bilagor" },
+  "settingsAutoAllowWarning": { "message": "Varje HTML-bilaga visas utan att fråga. De körs fortfarande inom en sandlådetilläggssida med ogenomskinligt ursprung, men säkerställ att detta matchar din risktolerans." },
+  "previewAttachmentBtn": { "message": "Visa bilaga" },
+  "previewBtn": { "message": "Visa" },
+  "viewerWindowLoading": { "message": "Läser in bilaga…" },
+  "viewerWindowErrorTitle": { "message": "Kan inte förhandsgranska" },
+  "viewerWindowMissingUrl": { "message": "Ingen bilag-URL angiven." },
+  "viewerWindowPrint": { "message": "Skriv ut" }
+}

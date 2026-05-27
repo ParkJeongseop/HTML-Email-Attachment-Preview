@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "ઈમેઈલ HTML જોડાણ પૂર્વાવલોકન" },
+  "extensionDescription": { "message": "ઈમેઈલના HTML જોડાણોનું સીધું પૂર્વાવલોકન કરો — ડાઉનલોડ જરૂરી નથી. પ્રેષક-આધારિત મંજૂરી સૂચિ સાથે." },
+  "actionTitle": { "message": "ઈમેઈલ HTML જોડાણ પૂર્વાવલોકન" },
+  "bannerTitle": { "message": "આ HTML જોડાણ બતાવવું છે?" },
+  "bannerSender": {
+    "message": "પ્રેષક: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "એક વખત બતાવો" },
+  "bannerAlways": { "message": "આ પ્રેષક પર હંમેશા વિશ્વાસ કરો" },
+  "bannerDismiss": { "message": "બંધ કરો" },
+  "popupTitle": { "message": "ઈમેઈલ HTML જોડાણ પૂર્વાવલોકન" },
+  "popupSendersHeading": { "message": "વિશ્વસનીય પ્રેષકો" },
+  "popupSendersInactive": { "message": "ઓટો-મંજૂરી ચાલુ છે, તેથી પ્રેષક યાદી વાપરવામાં આવતી નથી. પ્રેષકોને સંચાલિત કરવા તેને બંધ કરો." },
+  "popupEmpty": { "message": "હજુ સુધી કોઈ વિશ્વસનીય પ્રેષક નથી. જ્યારે તમે બેનર પર \"આ પ્રેષક પર હંમેશા વિશ્વાસ કરો\" પસંદ કરશો ત્યારે તેઓ ઉમેરાશે." },
+  "popupRemove": { "message": "દૂર કરો" },
+  "settingsAutoAllowLabel": { "message": "બધા HTML જોડાણો આપમેળે બતાવો" },
+  "settingsAutoAllowWarning": { "message": "દરેક HTML જોડાણ પૂછ્યા વગર બતાવાશે. તેઓ હજુ પણ અપારદર્શી મૂળ સાથેના sandbox એક્સટેન્શન પેજમાં ચાલે છે, પરંતુ ખાતરી કરો કે આ તમારી જોખમ સહિષ્ણુતા સાથે મેળ ખાય છે." },
+  "previewAttachmentBtn": { "message": "જોડાણ પૂર્વાવલોકન" },
+  "previewBtn": { "message": "પૂર્વાવલોકન" },
+  "viewerWindowLoading": { "message": "જોડાણ લોડ થઈ રહ્યું છે…" },
+  "viewerWindowErrorTitle": { "message": "પૂર્વાવલોકન શક્ય નથી" },
+  "viewerWindowMissingUrl": { "message": "કોઈ જોડાણ URL પ્રદાન કરવામાં આવ્યું નથી." },
+  "viewerWindowPrint": { "message": "છાપો" }
+}

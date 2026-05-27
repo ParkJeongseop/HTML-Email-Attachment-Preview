@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Previzualizare atașamente HTML email" },
+  "extensionDescription": { "message": "Previzualizați atașamentele HTML din email direct — fără descărcare. Cu listă de expeditori permiși." },
+  "actionTitle": { "message": "Previzualizare atașamente HTML email" },
+  "bannerTitle": { "message": "Afișați acest atașament HTML?" },
+  "bannerSender": {
+    "message": "Expeditor: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Afișează o dată" },
+  "bannerAlways": { "message": "Aveți încredere mereu în acest expeditor" },
+  "bannerDismiss": { "message": "Închide" },
+  "popupTitle": { "message": "Previzualizare atașamente HTML email" },
+  "popupSendersHeading": { "message": "Expeditori de încredere" },
+  "popupSendersInactive": { "message": "Permisiunea automată este activată, deci lista de expeditori nu este folosită. Dezactivați-o pentru a gestiona expeditorii." },
+  "popupEmpty": { "message": "Niciun expeditor de încredere încă. Vor fi adăugați când alegeți \"Aveți încredere mereu în acest expeditor\" pe banner." },
+  "popupRemove": { "message": "Eliminați" },
+  "settingsAutoAllowLabel": { "message": "Afișați automat toate atașamentele HTML" },
+  "settingsAutoAllowWarning": { "message": "Fiecare atașament HTML va fi afișat fără a întreba. Acestea rulează în continuare într-o pagină de extensie sandbox cu origine opacă, dar asigurați-vă că aceasta corespunde toleranței dvs. la risc." },
+  "previewAttachmentBtn": { "message": "Previzualizați atașamentul" },
+  "previewBtn": { "message": "Previzualizați" },
+  "viewerWindowLoading": { "message": "Se încarcă atașamentul…" },
+  "viewerWindowErrorTitle": { "message": "Nu se poate previzualiza" },
+  "viewerWindowMissingUrl": { "message": "Nu a fost furnizat URL-ul atașamentului." },
+  "viewerWindowPrint": { "message": "Imprimă" }
+}

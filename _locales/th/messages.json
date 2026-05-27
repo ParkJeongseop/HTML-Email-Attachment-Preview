@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "ดูตัวอย่างไฟล์แนบ HTML ในอีเมล" },
+  "extensionDescription": { "message": "ดูตัวอย่างไฟล์แนบ HTML ของอีเมลโดยตรง — ไม่ต้องดาวน์โหลด พร้อมรายการอนุญาตตามผู้ส่ง" },
+  "actionTitle": { "message": "ดูตัวอย่างไฟล์แนบ HTML ในอีเมล" },
+  "bannerTitle": { "message": "แสดงไฟล์แนบ HTML นี้?" },
+  "bannerSender": {
+    "message": "ผู้ส่ง: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "แสดงครั้งเดียว" },
+  "bannerAlways": { "message": "ไว้ใจผู้ส่งนี้เสมอ" },
+  "bannerDismiss": { "message": "ปิด" },
+  "popupTitle": { "message": "ดูตัวอย่างไฟล์แนบ HTML ในอีเมล" },
+  "popupSendersHeading": { "message": "ผู้ส่งที่ไว้ใจ" },
+  "popupSendersInactive": { "message": "การอนุญาตอัตโนมัติเปิดอยู่ จึงไม่ใช้รายการผู้ส่ง ปิดเพื่อจัดการผู้ส่ง" },
+  "popupEmpty": { "message": "ยังไม่มีผู้ส่งที่ไว้ใจ จะถูกเพิ่มเมื่อคุณเลือก \"ไว้ใจผู้ส่งนี้เสมอ\" บนแบนเนอร์" },
+  "popupRemove": { "message": "ลบ" },
+  "settingsAutoAllowLabel": { "message": "แสดงไฟล์แนบ HTML ทั้งหมดอัตโนมัติ" },
+  "settingsAutoAllowWarning": { "message": "ไฟล์แนบ HTML ทุกชิ้นจะแสดงโดยไม่ถาม ยังคงทำงานในหน้าส่วนขยายแซนด์บ็อกซ์ที่มีต้นทางทึบ แต่โปรดตรวจสอบให้แน่ใจว่าตรงกับระดับความเสี่ยงที่คุณยอมรับได้" },
+  "previewAttachmentBtn": { "message": "ดูตัวอย่างไฟล์แนบ" },
+  "previewBtn": { "message": "ดูตัวอย่าง" },
+  "viewerWindowLoading": { "message": "กำลังโหลดไฟล์แนบ…" },
+  "viewerWindowErrorTitle": { "message": "ไม่สามารถดูตัวอย่าง" },
+  "viewerWindowMissingUrl": { "message": "ไม่ได้ระบุ URL ไฟล์แนบ" },
+  "viewerWindowPrint": { "message": "พิมพ์" }
+}

@@ -1,0 +1,26 @@
+{
+  "extensionName": { "message": "Pré-visualização de anexos HTML de email" },
+  "extensionDescription": { "message": "Pré-visualize anexos HTML de email diretamente — sem necessidade de download. Com lista de remetentes permitidos." },
+  "actionTitle": { "message": "Pré-visualização de anexos HTML de email" },
+  "bannerTitle": { "message": "Mostrar este anexo HTML?" },
+  "bannerSender": {
+    "message": "Remetente: $EMAIL$",
+    "placeholders": { "email": { "content": "$1" } }
+  },
+  "bannerOnce": { "message": "Mostrar uma vez" },
+  "bannerAlways": { "message": "Confiar sempre neste remetente" },
+  "bannerDismiss": { "message": "Dispensar" },
+  "popupTitle": { "message": "Pré-visualização de anexos HTML de email" },
+  "popupSendersHeading": { "message": "Remetentes de confiança" },
+  "popupSendersInactive": { "message": "A permissão automática está ativada, pelo que a lista de remetentes não é usada. Desative-a para gerir remetentes." },
+  "popupEmpty": { "message": "Ainda não há remetentes de confiança. Serão adicionados quando escolher \"Confiar sempre neste remetente\" no banner." },
+  "popupRemove": { "message": "Remover" },
+  "settingsAutoAllowLabel": { "message": "Mostrar automaticamente todos os anexos HTML" },
+  "settingsAutoAllowWarning": { "message": "Todos os anexos HTML serão mostrados sem perguntar. Continuam a ser executados numa página de extensão em sandbox com origem opaca, mas certifique-se de que isto corresponde à sua tolerância ao risco." },
+  "previewAttachmentBtn": { "message": "Pré-visualizar anexo" },
+  "previewBtn": { "message": "Pré-visualizar" },
+  "viewerWindowLoading": { "message": "A carregar anexo…" },
+  "viewerWindowErrorTitle": { "message": "Não é possível pré-visualizar" },
+  "viewerWindowMissingUrl": { "message": "Não foi fornecido URL do anexo." },
+  "viewerWindowPrint": { "message": "Imprimir" }
+}
