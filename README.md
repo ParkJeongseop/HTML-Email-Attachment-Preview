@@ -36,10 +36,6 @@ The extension popup also offers an explicit opt-in **auto-allow** toggle: when o
 bash publish.sh
 ```
 
-## TODO before first release
-
-- [ ] Add extension icons (16/48/128) and reference them in `manifest.json`
-
 ## License
 
 MIT

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- rounded background -->
+  <rect width="128" height="128" rx="24" fill="#1a73e8"/>
+
+  <!-- envelope (email) — coords match Email-Sender-Info for family feel -->
+  <rect x="22" y="40" width="84" height="58" rx="6" fill="#ffffff"/>
+  <path d="M22 46 L64 70 L106 46"
+        fill="none" stroke="#1a73e8" stroke-width="5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- HTML page badge (bottom-right) — same region as ESI's person badge -->
+  <rect x="74" y="68" width="44" height="50" rx="4" fill="#1a73e8"/>
+  <!-- inner page with folded top-right corner -->
+  <path d="M80 74 L100 74 L112 86 L112 110 a2 2 0 0 1 -2 2 L80 112 a2 2 0 0 1 -2 -2 L78 76 a2 2 0 0 1 2 -2 Z"
+        fill="#ffffff"/>
+  <path d="M100 74 L100 86 L112 86"
+        fill="#dbe7fa" stroke="#1a73e8" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- </> tag inside the page -->
+  <path d="M88 88 L84 93 L88 98"
+        fill="none" stroke="#1a73e8" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="93" y1="100" x2="100" y2="86"
+        stroke="#1a73e8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M104 88 L108 93 L104 98"
+        fill="none" stroke="#1a73e8" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
