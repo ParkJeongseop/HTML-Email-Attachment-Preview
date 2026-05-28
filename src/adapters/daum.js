@@ -1,16 +1,22 @@
-// Daum Mail adapter.
+// Daum Mail adapter — also covers Kakao Mail.
 //
-// Daum shows attachments as `<li>` chips inside `<ul class="list_file">`.
+// Daum and Kakao share the same mail UI: `<li>` chips inside
+// `<ul class="list_file">`, identical class names, identical chip layout.
+// The only host-level difference is the download host:
+//   - Daum:  cmail.daum.net
+//   - Kakao: cmail.kakao.com
+// Both are registered in manifest host_permissions so the background
+// fetch proxy can pull HTML from either.
+//
 // PDF chips include an `<a class="btn_preview">미리보기</a>` inside the
-// `.info_file` span, which opens Daum's PDF preview. HTML chips don't get
-// that button by default — this adapter inserts an identical anchor into
-// HTML chips so users get the same one-click preview UX they're used to.
+// `.info_file` span, which opens the host's PDF preview. HTML chips don't
+// get that button by default — this adapter inserts an identical anchor
+// into HTML chips so users get the same one-click preview UX.
 //
-// The download URL on a chip points at `cmail.daum.net`, which is a
-// different host from `mail.daum.net`. Daum currently allows the
-// content-script fetch (CORS headers permit it), but we still route
-// through the background `heap:fetch` proxy for symmetry with the Naver
-// adapter and so the path keeps working if Daum tightens its CORS later.
+// Content-script fetch on cmail.{daum,kakao} works (CORS headers permit
+// it), but we still route through the background `heap:fetch` proxy for
+// symmetry with the Naver adapter and so the path keeps working if the
+// hosts tighten their CORS later.
 
 (function () {
   const CHIP_SELECTOR     = 'ul.list_file > li';

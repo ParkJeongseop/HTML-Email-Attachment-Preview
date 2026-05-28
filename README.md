@@ -20,6 +20,7 @@ The extension popup also offers an explicit opt-in **auto-allow** toggle: when o
 - Gmail ✅
 - Naver Mail ✅
 - Daum Mail ✅
+- Kakao Mail ✅
 
 ## Tested mail patterns (Gmail)
 

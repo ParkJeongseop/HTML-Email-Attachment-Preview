@@ -30,7 +30,9 @@
     "https://mail.naver.com/*",
     "https://download.mail.naver.com/*",
     "https://mail.daum.net/*",
-    "https://cmail.daum.net/*"
+    "https://cmail.daum.net/*",
+    "https://mail.kakao.com/*",
+    "https://cmail.kakao.com/*"
   ],
   "content_scripts": [
     {
@@ -60,7 +62,10 @@
       "run_at": "document_idle"
     },
     {
-      "matches": ["https://mail.daum.net/*"],
+      "matches": [
+        "https://mail.daum.net/*",
+        "https://mail.kakao.com/*"
+      ],
       "js": [
         "src/lib/sender-extract.js",
         "src/lib/settings.js",
@@ -88,7 +93,8 @@
       "matches": [
         "https://mail.google.com/*",
         "https://mail.naver.com/*",
-        "https://mail.daum.net/*"
+        "https://mail.daum.net/*",
+        "https://mail.kakao.com/*"
       ]
     }
   ],
