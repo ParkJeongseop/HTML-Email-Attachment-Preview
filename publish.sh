@@ -15,7 +15,7 @@ set -euo pipefail
 #
 # 필요 도구: zip, jq  (WSL 에서 실행하세요)
 
-SRC=(_locales src)
+SRC=(_locales icons src)
 
 build() {
   local out=$1 jq_filter=$2
@@ -24,6 +24,7 @@ build() {
   abs_out="$(pwd)/$out"
 
   cp -r "${SRC[@]}" "$stage/"
+  rm -f "$stage/icons/icon.svg"          # SVG 소스는 패키지에서 제외
   jq "$jq_filter" manifest.json > "$stage/manifest.json"
 
   rm -f "$abs_out"
