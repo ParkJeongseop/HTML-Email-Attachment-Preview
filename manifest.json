@@ -82,7 +82,7 @@
     "pages": ["src/ui/viewer.html"]
   },
   "content_security_policy": {
-    "sandbox": "sandbox allow-scripts allow-forms allow-popups allow-modals; script-src * 'unsafe-inline' 'unsafe-eval' data: blob:; style-src * 'unsafe-inline' data: blob:; img-src * data: blob:; font-src * data: blob:; connect-src * data: blob:; frame-src * data: blob:; child-src * data: blob:; object-src * data: blob:; media-src * data: blob:; default-src * 'unsafe-inline' 'unsafe-eval' data: blob:;"
+    "sandbox": "sandbox allow-scripts allow-forms allow-popups allow-modals allow-downloads; script-src * 'unsafe-inline' 'unsafe-eval' data: blob:; style-src * 'unsafe-inline' data: blob:; img-src * data: blob:; font-src * data: blob:; connect-src * data: blob:; frame-src * data: blob:; child-src * data: blob:; object-src * data: blob:; media-src * data: blob:; default-src * 'unsafe-inline' 'unsafe-eval' data: blob:;"
   },
   "web_accessible_resources": [
     {
