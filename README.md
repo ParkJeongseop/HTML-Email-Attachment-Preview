@@ -6,6 +6,7 @@
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/html-email-attachment-pre/loijnellbcoafmelmppalpbeglohlnbk)
 [![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Install-FF7139?logo=firefox&logoColor=white)](https://addons.mozilla.org/addon/html-email-attachment-preview/)
+[![Whale Store](https://img.shields.io/badge/Whale_Store-Install-1EC800?logo=naver&logoColor=white)](https://store.whale.naver.com/detail/ackcgfffbongepgnnhhfjhlcbnhcfido)
 
 [English](#english) · [한국어](#한국어)
 
