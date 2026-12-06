@@ -49,6 +49,20 @@ function renderSenderList(list) {
   for (const email of list) {
     const li = document.createElement('li');
 
+    // Only the sender's domain (never the full address) goes to Google.
+    const favicon = document.createElement('img');
+    favicon.className = 'favicon';
+    favicon.alt = '';
+    favicon.referrerPolicy = 'no-referrer';
+    favicon.addEventListener('error', () => {
+      favicon.style.visibility = 'hidden';
+    });
+    favicon.src =
+      'https://www.google.com/s2/favicons?domain=' +
+      encodeURIComponent(email.split('@').pop()) +
+      '&sz=32';
+    li.appendChild(favicon);
+
     const span = document.createElement('span');
     span.className = 'email';
     span.textContent = email;

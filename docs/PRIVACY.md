@@ -29,7 +29,9 @@ You can remove either at any time from the extension popup.
 
 ### Network activity
 
-The extension performs network requests only for attachment downloads that the user's mail service (Gmail, Naver Mail, Daum Mail, Kakao Mail) already exposes to the signed-in session. These requests go from the user's browser to the mail service using the user's own authentication cookies — the extension does not proxy, log, or forward them.
+Apart from the favicon lookup described below, the extension performs network requests only for attachment downloads that the user's mail service (Gmail, Naver Mail, Daum Mail, Kakao Mail) already exposes to the signed-in session. These requests go from the user's browser to the mail service using the user's own authentication cookies — the extension does not proxy, log, or forward them.
+
+When you open the popup, it loads a favicon for each trusted sender from Google's favicon service (`www.google.com/s2/favicons`). Only the sender's domain (e.g. `example.com`) is included in that request — never the full email address.
 
 Rendered attachments are shown inside a sandboxed extension page at an opaque origin. The extension does not send the rendered HTML anywhere.
 
@@ -73,7 +75,9 @@ Rendered attachments are shown inside a sandboxed extension page at an opaque or
 
 ### 네트워크 활동
 
-확장 프로그램은 사용자가 이미 로그인한 메일 서비스(Gmail · 네이버메일 · 다음메일 · 카카오메일)가 제공하는 첨부 다운로드 API를 통해서만 네트워크 요청을 수행합니다. 이 요청은 사용자의 브라우저에서 사용자 본인의 인증 쿠키를 사용해 해당 메일 서비스로 직접 이루어지며, 확장 프로그램이 이를 프록시하거나 로그하거나 전달하지 않습니다.
+아래의 파비콘 조회를 제외하면, 확장 프로그램은 사용자가 이미 로그인한 메일 서비스(Gmail · 네이버메일 · 다음메일 · 카카오메일)가 제공하는 첨부 다운로드 API를 통해서만 네트워크 요청을 수행합니다. 이 요청은 사용자의 브라우저에서 사용자 본인의 인증 쿠키를 사용해 해당 메일 서비스로 직접 이루어지며, 확장 프로그램이 이를 프록시하거나 로그하거나 전달하지 않습니다.
+
+팝업을 열면 신뢰 발신자별 파비콘을 Google 파비콘 서비스(`www.google.com/s2/favicons`)에서 불러옵니다. 이 요청에는 발신자의 도메인(예: `example.com`)만 포함되며, 전체 이메일 주소는 전송되지 않습니다.
 
 렌더링된 첨부 내용은 opaque origin의 샌드박스 확장 페이지 안에서만 표시되며, 확장 프로그램은 렌더링된 HTML을 어디에도 전송하지 않습니다.
 

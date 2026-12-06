@@ -182,6 +182,12 @@ li {
   border-bottom: 1px solid var(--border);
 }
 li:last-child { border-bottom: none; }
+.favicon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+}
 .email {
   flex: 1;
   font-size: 12.5px;
